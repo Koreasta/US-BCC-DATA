@@ -107,5 +107,31 @@ def main():
         })
 
     latest = history[-1]
-    latest_phase = determine
+    latest_phase = determine_phase(latest["level"], latest["momentum"])
 
+    output = {
+        "updated_at": datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC"),
+        "current": {
+            "date": latest["date"],
+            "level": latest["level"],
+            "momentum": latest["momentum"],
+            **latest_phase,
+        },
+        "indicators": {
+            "INDPRO": round(float(df["INDPRO"].iloc[-1]), 2),
+            "PAYEMS": round(float(df["PAYEMS"].iloc[-1]), 2),
+            "UMCSENT": round(float(df["UMCSENT"].iloc[-1]), 2),
+            "T10Y2Y": round(float(df["T10Y2Y"].iloc[-1]), 2),
+        },
+        "history": history,
+    }
+
+    os.makedirs("data", exist_ok=True)
+    with open("data/cycle_history.json", "w", encoding="utf-8") as f:
+        json.dump(output, f, ensure_ascii=False, indent=2)
+
+    print(f"Successfully generated data/cycle_history.json (Latest: {latest['date']})")
+
+
+if __name__ == "__main__":
+    main()
