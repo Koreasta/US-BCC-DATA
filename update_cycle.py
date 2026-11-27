@@ -21,6 +21,18 @@ MACRO_INDICATORS = [
     {"id": "CPIAUCSL", "name": "소비자물가"},
 ]
 
+# 미국 국채 수익률 곡선 (만기별 FRED 시리즈)
+TREASURY_MATURITIES = [
+    {"id": "DGS3MO", "label": "3M"},
+    {"id": "DGS1", "label": "1Y"},
+    {"id": "DGS2", "label": "2Y"},
+    {"id": "DGS5", "label": "5Y"},
+    {"id": "DGS7", "label": "7Y"},
+    {"id": "DGS10", "label": "10Y"},
+    {"id": "DGS20", "label": "20Y"},
+    {"id": "DGS30", "label": "30Y"},
+]
+
 # 1. 주식 ETF: S&P 500 벤치마크(SPY) + SPDR (XL) 11개 전체 섹터
 EQUITY_ETFS = [
     {"ticker": "SPY", "name": "S&P 500 지수", "phase": "시장 벤치마크", "is_benchmark": True},
@@ -135,6 +147,17 @@ def get_value_as_of_date(daily_series: pd.Series, target_date_str: str):
     return float(valid.iloc[-1])
 
 
+def get_curve_status(spread_10_2) -> dict:
+    if spread_10_2 is None:
+        return {"status": "데이터 확인 중", "color": "#64748B", "bg": "#F1F5F9"}
+    if spread_10_2 < 0:
+        return {"status": "장단기 역전", "color": "#DC2626", "bg": "#FEF2F2"}
+    elif spread_10_2 < 0.5:
+        return {"status": "커브 평탄화", "color": "#D97706", "bg": "#FFFBEB"}
+    else:
+        return {"status": "정상 우상향", "color": "#059669", "bg": "#ECFDF5"}
+
+
 def fetch_monthly_etf_history(etf_list: list) -> dict:
     etf_monthly = {}
     for etf in etf_list:
@@ -196,12 +219,16 @@ def main():
         raw_series[sid] = s
         last_actual_dates[sid] = s.index[-1] if len(s) > 0 else ""
 
+    # 미국 국채 수익률 곡선 일별 시계열 수집 (3M ~ 30Y)
+    treasury_daily_map = {}
+    for mat in TREASURY_MATURITIES:
+        tid = mat["id"]
+        treasury_daily_map[tid] = fetch_fred_daily_series(tid, start_date="2018-06-01")
+
     # 한·미 금리 및 원/달러 환율 데이터 수집
-    # 1) 미국 연준 기준금리 상단(DFEDTARU, 일별 -> 매월 10일 시점 추출)
     us_rate_daily = fetch_fred_daily_series("DFEDTARU", start_date="2018-06-01")
-    # 2) 한국 3개월 은행간 금리(IR3TIB01KRM156N, 월별 -> 시점 매핑)
     kr_rate_monthly = fetch_fred_series("IR3TIB01KRM156N", limit=130)
-    # 3) 원/달러 환율(DEXKOUS 일별 + KRW=X 보완 -> 매월 10일 시점 추출)
+
     fx_daily_fred = fetch_fred_daily_series("DEXKOUS", start_date="2018-06-01")
     fx_daily_yf = fetch_krw_fallback_daily(start_date="2018-06-01")
     if len(fx_daily_fred) > 0 and len(fx_daily_yf) > 0:
@@ -259,6 +286,31 @@ def main():
         avg_y = round(sum(ys) / len(ys), 3)
         overall_phase = get_phase_label(avg_x, avg_y)
 
+        # 매월 10일 기준 미국 국채 수익률 곡선 스냅샷
+        curve_points = []
+        y2_val = None
+        y10_val = None
+        for mat in TREASURY_MATURITIES:
+            tid = mat["id"]
+            lbl = mat["label"]
+            val = get_value_as_of_date(treasury_daily_map[tid], view_date_10th)
+            val_round = round(val, 2) if val is not None else None
+            if lbl == "2Y":
+                y2_val = val_round
+            elif lbl == "10Y":
+                y10_val = val_round
+            curve_points.append({
+                "maturity": lbl,
+                "rate": val_round,
+            })
+
+        spread_10_2 = (
+            round(y10_val - y2_val, 2)
+            if (y10_val is not None and y2_val is not None)
+            else None
+        )
+        curve_meta = get_curve_status(spread_10_2)
+
         # 매월 10일 기준 미국·한국 금리 및 환율 스냅샷
         us_rate_val = get_value_as_of_date(us_rate_daily, view_date_10th)
         us_rate_round = round(us_rate_val, 2) if us_rate_val is not None else None
@@ -302,6 +354,12 @@ def main():
         timeline.append({
             "view_date": view_date_10th,
             "macro_month": m,
+            "yield_curve": {
+                "as_of_date": view_date_10th,
+                "points": curve_points,
+                "spread_10_2": spread_10_2,
+                **curve_meta,
+            },
             "rates_fx": {
                 "as_of_date": view_date_10th,
                 "us_rate": us_rate_round,
@@ -333,7 +391,7 @@ def main():
     with open("data/cycle_history.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Successfully generated {len(timeline)} months with 10th-day US/KR rates & USD/KRW FX.")
+    print(f"Successfully generated {len(timeline)} months with Yield Curve, Rates, and FX.")
 
 
 if __name__ == "__main__":
