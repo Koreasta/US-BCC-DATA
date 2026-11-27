@@ -85,6 +85,56 @@ def fetch_fred_series(series_id: str, limit: int = 130) -> pd.Series:
     return pd.Series(records).sort_index()
 
 
+def fetch_fred_daily_series(series_id: str, start_date: str = "2018-06-01") -> pd.Series:
+    """일별 FRED 시계열을 불러와 날짜(YYYY-MM-DD) 인덱스 Series로 반환"""
+    if not FRED_API_KEY:
+        raise ValueError("FRED_API_KEY 환경 변수가 설정되지 않았습니다.")
+    url = "https://api.stlouisfed.org/fred/series/observations"
+    params = {
+        "series_id": series_id,
+        "api_key": FRED_API_KEY,
+        "file_type": "json",
+        "observation_start": start_date,
+        "sort_order": "asc",
+    }
+    resp = requests.get(url, params=params, timeout=30)
+    resp.raise_for_status()
+    obs = resp.json().get("observations", [])
+    records = {}
+    for item in obs:
+        val = item.get("value", ".")
+        if val != ".":
+            records[item["date"]] = float(val)
+    s = pd.Series(records)
+    if len(s) > 0:
+        s.index = pd.to_datetime(s.index)
+        s = s.sort_index()
+    return s
+
+
+def fetch_krw_fallback_daily(start_date: str = "2018-06-01") -> pd.Series:
+    """FRED 최신일 이후 원/달러 환율 보완용 일별 데이터"""
+    try:
+        hist = yf.Ticker("KRW=X").history(start=start_date, interval="1d")
+        hist = hist.dropna(subset=["Close"])
+        s = hist["Close"]
+        s.index = pd.to_datetime(s.index.strftime("%Y-%m-%d"))
+        return s[~s.index.duplicated(keep="last")].sort_index()
+    except Exception:
+        return pd.Series(dtype=float)
+
+
+def get_value_as_of_date(daily_series: pd.Series, target_date_str: str):
+    """target_date_str(매달 10일) 이하의 가장 최근 영업일 값을 반환"""
+    if daily_series is None or len(daily_series) == 0:
+        return None
+    target_dt = pd.to_datetime(target_date_str)
+    valid = daily_series[daily_series.index <= target_dt]
+    if len(valid) == 0:
+        return float(daily_series.iloc[0])
+    return float(valid.iloc[-1])
+
+
 def fetch_monthly_etf_history(etf_list: list) -> dict:
     etf_monthly = {}
     for etf in etf_list:
@@ -146,6 +196,22 @@ def main():
         raw_series[sid] = s
         last_actual_dates[sid] = s.index[-1] if len(s) > 0 else ""
 
+    # 한·미 금리 및 원/달러 환율 데이터 수집
+    # 1) 미국 연준 기준금리 상단(DFEDTARU, 일별 -> 매월 10일 시점 추출)
+    us_rate_daily = fetch_fred_daily_series("DFEDTARU", start_date="2018-06-01")
+    # 2) 한국 3개월 은행간 금리(IR3TIB01KRM156N, 월별 -> 시점 매핑)
+    kr_rate_monthly = fetch_fred_series("IR3TIB01KRM156N", limit=130)
+    # 3) 원/달러 환율(DEXKOUS 일별 + KRW=X 보완 -> 매월 10일 시점 추출)
+    fx_daily_fred = fetch_fred_daily_series("DEXKOUS", start_date="2018-06-01")
+    fx_daily_yf = fetch_krw_fallback_daily(start_date="2018-06-01")
+    if len(fx_daily_fred) > 0 and len(fx_daily_yf) > 0:
+        extra_yf = fx_daily_yf[fx_daily_yf.index > fx_daily_fred.index[-1]]
+        fx_daily = pd.concat([fx_daily_fred, extra_yf]).sort_index()
+    elif len(fx_daily_fred) > 0:
+        fx_daily = fx_daily_fred
+    else:
+        fx_daily = fx_daily_yf
+
     df = pd.DataFrame(raw_series).sort_index()
     df_filled = df.ffill().dropna()
 
@@ -168,8 +234,10 @@ def main():
 
     target_months = [m for m in z_level.index if m >= START_MONTH]
     timeline = []
+    prev_fx_val = None
 
     for m in target_months:
+        view_date_10th = f"{m}-10"
         clock_items = []
         xs, ys = [], []
         for item in MACRO_INDICATORS:
@@ -191,6 +259,33 @@ def main():
         avg_y = round(sum(ys) / len(ys), 3)
         overall_phase = get_phase_label(avg_x, avg_y)
 
+        # 매월 10일 기준 미국·한국 금리 및 환율 스냅샷
+        us_rate_val = get_value_as_of_date(us_rate_daily, view_date_10th)
+        us_rate_round = round(us_rate_val, 2) if us_rate_val is not None else None
+
+        if len(kr_rate_monthly) > 0:
+            valid_kr = kr_rate_monthly[kr_rate_monthly.index <= m]
+            kr_rate_val = float(valid_kr.iloc[-1]) if len(valid_kr) > 0 else float(kr_rate_monthly.iloc[0])
+            kr_rate_round = round(kr_rate_val, 2)
+        else:
+            kr_rate_round = None
+
+        rate_spread = (
+            round(kr_rate_round - us_rate_round, 2)
+            if (kr_rate_round is not None and us_rate_round is not None)
+            else None
+        )
+
+        fx_val = get_value_as_of_date(fx_daily, view_date_10th)
+        fx_round = round(fx_val, 2) if fx_val is not None else None
+        fx_mom_pct = (
+            round(((fx_round - prev_fx_val) / prev_fx_val) * 100, 2)
+            if (fx_round is not None and prev_fx_val is not None and prev_fx_val > 0)
+            else 0.0
+        )
+        if fx_round is not None:
+            prev_fx_val = fx_round
+
         month_equities = build_month_snapshot(EQUITY_ETFS, equity_monthly, m)
         month_commodities = build_month_snapshot(COMMODITY_ETFS, commodity_monthly, m)
         month_comm_details = build_month_snapshot(COMMODITY_DETAIL_ETFS, commodity_detail_monthly, m)
@@ -205,8 +300,16 @@ def main():
         top3_comm_details = sorted(comm_detail_valid, key=lambda x: x["mom_pct"], reverse=True)[:3]
 
         timeline.append({
-            "view_date": f"{m}-10",
+            "view_date": view_date_10th,
             "macro_month": m,
+            "rates_fx": {
+                "as_of_date": view_date_10th,
+                "us_rate": us_rate_round,
+                "kr_rate": kr_rate_round,
+                "spread": rate_spread,
+                "usd_krw": fx_round,
+                "fx_mom_pct": fx_mom_pct,
+            },
             "summary": {
                 "avg_x": avg_x,
                 "avg_y": avg_y,
@@ -230,7 +333,7 @@ def main():
     with open("data/cycle_history.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Successfully generated {len(timeline)} months with SPY, DB6, and Top8 Commodities.")
+    print(f"Successfully generated {len(timeline)} months with 10th-day US/KR rates & USD/KRW FX.")
 
 
 if __name__ == "__main__":
