@@ -21,7 +21,7 @@ MACRO_INDICATORS = [
     {"id": "CPIAUCSL", "name": "소비자물가"},
 ]
 
-# 주식 ETF: S&P 500 벤치마크(SPY) + SPDR (XL) 11개 전체 섹터
+# 1. 주식 ETF: S&P 500 벤치마크(SPY) + SPDR (XL) 11개 전체 섹터
 EQUITY_ETFS = [
     {"ticker": "SPY", "name": "S&P 500 지수", "phase": "시장 벤치마크", "is_benchmark": True},
     {"ticker": "XLK", "name": "기술", "phase": "상승기", "is_benchmark": False},
@@ -37,7 +37,7 @@ EQUITY_ETFS = [
     {"ticker": "XLU", "name": "유틸리티", "phase": "수축기", "is_benchmark": False},
 ]
 
-# 원자재 ETF: Invesco DB 원자재 시리즈 6종
+# 2. 원자재 ETF (기존 DB 시리즈 6종)
 COMMODITY_ETFS = [
     {"ticker": "DBC", "name": "종합 원자재", "phase": "상승기"},
     {"ticker": "DBE", "name": "에너지 (원유·가스)", "phase": "상승기"},
@@ -45,6 +45,18 @@ COMMODITY_ETFS = [
     {"ticker": "DBB", "name": "산업용 금속 (구리·알루미늄)", "phase": "회복기"},
     {"ticker": "DBP", "name": "귀금속 (금·은)", "phase": "수축기·하강기"},
     {"ticker": "DBA", "name": "농산물 (곡물·소프트)", "phase": "하강기"},
+]
+
+# 3. 원자재-상세 ETF (분야별 규모 1위 정예 8종)
+COMMODITY_DETAIL_ETFS = [
+    {"ticker": "PDBC", "name": "종합 원자재 (AUM 1위)", "phase": "상승기"},
+    {"ticker": "USO", "name": "WTI 원유 (AUM 1위)", "phase": "상승기"},
+    {"ticker": "UNG", "name": "천연가스 (AUM 1위)", "phase": "상승기"},
+    {"ticker": "GLD", "name": "금 현물 (AUM 1위)", "phase": "수축기·하강기"},
+    {"ticker": "SLV", "name": "은 현물 (AUM 1위)", "phase": "하강기·수축기"},
+    {"ticker": "CPER", "name": "구리 단일 (AUM 1위)", "phase": "회복기"},
+    {"ticker": "DBB", "name": "비철금속 종합 (AUM 1위)", "phase": "회복기"},
+    {"ticker": "DBA", "name": "농산물 종합 (AUM 1위)", "phase": "하강기"},
 ]
 
 START_MONTH = "2018-07"
@@ -152,6 +164,7 @@ def main():
 
     equity_monthly = fetch_monthly_etf_history(EQUITY_ETFS)
     commodity_monthly = fetch_monthly_etf_history(COMMODITY_ETFS)
+    commodity_detail_monthly = fetch_monthly_etf_history(COMMODITY_DETAIL_ETFS)
 
     target_months = [m for m in z_level.index if m >= START_MONTH]
     timeline = []
@@ -180,12 +193,16 @@ def main():
 
         month_equities = build_month_snapshot(EQUITY_ETFS, equity_monthly, m)
         month_commodities = build_month_snapshot(COMMODITY_ETFS, commodity_monthly, m)
+        month_comm_details = build_month_snapshot(COMMODITY_DETAIL_ETFS, commodity_detail_monthly, m)
 
         sector_only = [e for e in month_equities if not e.get("is_benchmark") and e["mom_pct"] is not None]
         top3_equities = sorted(sector_only, key=lambda x: x["mom_pct"], reverse=True)[:3]
 
         comm_valid = [c for c in month_commodities if c["mom_pct"] is not None]
         top3_commodities = sorted(comm_valid, key=lambda x: x["mom_pct"], reverse=True)[:3]
+
+        comm_detail_valid = [c for c in month_comm_details if c["mom_pct"] is not None]
+        top3_comm_details = sorted(comm_detail_valid, key=lambda x: x["mom_pct"], reverse=True)[:3]
 
         timeline.append({
             "view_date": f"{m}-10",
@@ -200,6 +217,8 @@ def main():
             "etfs": month_equities,
             "top3_commodities": top3_commodities,
             "commodities": month_commodities,
+            "top3_commodity_details": top3_comm_details,
+            "commodity_details": month_comm_details,
         })
 
     output = {
@@ -211,7 +230,7 @@ def main():
     with open("data/cycle_history.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Successfully generated {len(timeline)} months with SPY & DB commodities.")
+    print(f"Successfully generated {len(timeline)} months with SPY, DB6, and Top8 Commodities.")
 
 
 if __name__ == "__main__":
