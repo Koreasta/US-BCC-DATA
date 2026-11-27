@@ -1,192 +1,1613 @@
 {
-  "updated_at": "2026-11-27 14:48:34 UTC",
-  "current": {
-    "date": "2026-10",
-    "level": 100.52,
-    "momentum": 0.258,
-    "phase": "Expansion",
-    "phase_kr": "확장기 (호황)",
-    "description": "경기가 장기 추세를 웃돌며 상승 모멘텀이 지속되는 국면입니다.",
-    "recommended_sectors": [
-      "기술(XLK)",
-      "산업재(XLI)",
-      "임의소비재(XLY)"
-    ]
-  },
-  "indicators": {
-    "INDPRO": 102.24,
-    "PAYEMS": 159293.0,
-    "UMCSENT": 48.0,
-    "T10Y2Y": 0.39
-  },
-  "history": [
+  "updated_at": "2026-11-27 14:55:05 UTC",
+  "timeline": [
     {
-      "date": "2024-11",
-      "level": 99.66,
-      "momentum": -0.176,
-      "phase": "Recession",
-      "phase_kr": "침체기 (수축)"
+      "view_date": "2025-12-10",
+      "macro_month": "2025-12",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": -0.771,
+          "y": -0.115,
+          "status": "확정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": -0.363,
+          "y": -1.36,
+          "status": "확정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": 0.556,
+          "y": -1.328,
+          "status": "확정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": -0.385,
+          "y": -0.516,
+          "status": "확정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": 0.028,
+          "y": -1.394,
+          "status": "확정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": -1.225,
+          "y": -0.875,
+          "status": "확정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": 1.57,
+          "y": 0.697,
+          "status": "확정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": -0.298,
+          "y": 0.917,
+          "status": "확정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": 0.282,
+          "y": 1.143,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": -0.089,
+          "y": -0.763,
+          "status": "확정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     },
     {
-      "date": "2024-12",
-      "level": 100.09,
-      "momentum": 0.435,
-      "phase": "Expansion",
-      "phase_kr": "확장기 (호황)"
+      "view_date": "2026-01-10",
+      "macro_month": "2026-01",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": -0.681,
+          "y": -0.796,
+          "status": "확정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": 0.296,
+          "y": -1.064,
+          "status": "확정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": 0.556,
+          "y": -0.772,
+          "status": "확정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": 0.031,
+          "y": -0.486,
+          "status": "확정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": 0.446,
+          "y": -0.947,
+          "status": "확정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": 1.345,
+          "y": 0.471,
+          "status": "확정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": -1.215,
+          "y": -0.518,
+          "status": "확정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": -0.113,
+          "y": 0.804,
+          "status": "확정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": 0.113,
+          "y": 1.256,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": -0.538,
+          "y": -1.301,
+          "status": "확정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     },
     {
-      "date": "2025-01",
-      "level": 100.45,
-      "momentum": 0.361,
-      "phase": "Expansion",
-      "phase_kr": "확장기 (호황)"
+      "view_date": "2026-02-10",
+      "macro_month": "2026-02",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": 0.133,
+          "y": -0.663,
+          "status": "확정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": -0.282,
+          "y": -1.346,
+          "status": "확정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": -0.556,
+          "y": -1.328,
+          "status": "확정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": 0.676,
+          "y": 0.19,
+          "status": "확정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": 0.549,
+          "y": -0.399,
+          "status": "확정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": -1.606,
+          "y": -1.135,
+          "status": "확정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": 2.362,
+          "y": 1.844,
+          "status": "확정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": -0.368,
+          "y": 0.436,
+          "status": "확정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": -0.085,
+          "y": 1.172,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": 0.088,
+          "y": -1.213,
+          "status": "확정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     },
     {
-      "date": "2025-02",
-      "level": 99.96,
-      "momentum": -0.491,
-      "phase": "Recession",
-      "phase_kr": "침체기 (수축)"
+      "view_date": "2026-03-10",
+      "macro_month": "2026-03",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": 0.141,
+          "y": -0.522,
+          "status": "확정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": 0.209,
+          "y": -1.137,
+          "status": "확정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": 0.556,
+          "y": -0.772,
+          "status": "확정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": 0.026,
+          "y": 0.217,
+          "status": "확정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": 0.375,
+          "y": -0.024,
+          "status": "확정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": 3.028,
+          "y": 1.893,
+          "status": "확정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": -3.17,
+          "y": -1.327,
+          "status": "확정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": -0.988,
+          "y": -0.552,
+          "status": "확정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": -0.339,
+          "y": 0.833,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": 1.749,
+          "y": 0.536,
+          "status": "확정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     },
     {
-      "date": "2025-03",
-      "level": 99.5,
-      "momentum": -0.458,
-      "phase": "Recession",
-      "phase_kr": "침체기 (수축)"
+      "view_date": "2026-04-10",
+      "macro_month": "2026-04",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": 0.8,
+          "y": 0.278,
+          "status": "확정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": 0.057,
+          "y": -1.08,
+          "status": "확정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": 0.0,
+          "y": -0.772,
+          "status": "확정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": 0.245,
+          "y": 0.461,
+          "status": "확정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": 0.118,
+          "y": 0.094,
+          "status": "확정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": -1.604,
+          "y": 0.289,
+          "status": "확정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": 1.491,
+          "y": 0.164,
+          "status": "확정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": 2.613,
+          "y": 2.061,
+          "status": "확정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": -0.028,
+          "y": 0.805,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": 1.013,
+          "y": 1.548,
+          "status": "확정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     },
     {
-      "date": "2025-04",
-      "level": 99.69,
-      "momentum": 0.187,
-      "phase": "Recovery",
-      "phase_kr": "회복기 (반등)"
+      "view_date": "2026-05-10",
+      "macro_month": "2026-05",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": 0.52,
+          "y": 0.798,
+          "status": "확정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": 0.071,
+          "y": -1.009,
+          "status": "확정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": 0.0,
+          "y": -0.772,
+          "status": "확정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": 1.275,
+          "y": 1.736,
+          "status": "확정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": -0.596,
+          "y": -0.502,
+          "status": "확정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": -1.235,
+          "y": -0.946,
+          "status": "확정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": 0.23,
+          "y": 0.394,
+          "status": "확정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": -3.299,
+          "y": -1.239,
+          "status": "확정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": -0.085,
+          "y": 0.72,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": 0.795,
+          "y": 2.343,
+          "status": "확정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     },
     {
-      "date": "2025-05",
-      "level": 99.43,
-      "momentum": -0.264,
-      "phase": "Recession",
-      "phase_kr": "침체기 (수축)"
+      "view_date": "2026-06-10",
+      "macro_month": "2026-06",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": -0.37,
+          "y": 0.428,
+          "status": "확정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": 0.073,
+          "y": -0.936,
+          "status": "확정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": 0.556,
+          "y": -0.216,
+          "status": "확정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": -0.377,
+          "y": 1.359,
+          "status": "확정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": -0.266,
+          "y": -0.768,
+          "status": "확정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": 1.68,
+          "y": 0.735,
+          "status": "확정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": -0.285,
+          "y": 0.109,
+          "status": "확정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": 1.696,
+          "y": 0.458,
+          "status": "확정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": -0.367,
+          "y": 0.353,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": -1.443,
+          "y": 0.9,
+          "status": "확정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     },
     {
-      "date": "2025-06",
-      "level": 99.84,
-      "momentum": 0.416,
-      "phase": "Recovery",
-      "phase_kr": "회복기 (반등)"
+      "view_date": "2026-07-10",
+      "macro_month": "2026-07",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": -0.023,
+          "y": 0.404,
+          "status": "확정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": -0.105,
+          "y": -1.042,
+          "status": "확정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": 0.556,
+          "y": 0.34,
+          "status": "확정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": -0.683,
+          "y": 0.676,
+          "status": "확정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": 0.493,
+          "y": -0.275,
+          "status": "확정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": -1.162,
+          "y": -0.428,
+          "status": "확정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": 0.867,
+          "y": 0.976,
+          "status": "확정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": 0.646,
+          "y": 1.104,
+          "status": "확정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": 0.056,
+          "y": 0.41,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": -0.328,
+          "y": 0.572,
+          "status": "확정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     },
     {
-      "date": "2025-07",
-      "level": 100.58,
-      "momentum": 0.738,
-      "phase": "Expansion",
-      "phase_kr": "확장기 (호황)"
+      "view_date": "2026-08-10",
+      "macro_month": "2026-08",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": 0.301,
+          "y": 0.706,
+          "status": "확정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": 0.364,
+          "y": -0.677,
+          "status": "확정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": 0.0,
+          "y": 0.34,
+          "status": "확정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": 0.584,
+          "y": 1.259,
+          "status": "확정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": -0.039,
+          "y": -0.315,
+          "status": "확정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": 0.471,
+          "y": 0.044,
+          "status": "확정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": 0.377,
+          "y": 1.353,
+          "status": "확정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": -0.493,
+          "y": 0.61,
+          "status": "확정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": 0.254,
+          "y": 0.664,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": 0.101,
+          "y": 0.673,
+          "status": "확정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     },
     {
-      "date": "2025-08",
-      "level": 100.02,
-      "momentum": -0.56,
-      "phase": "Slowdown",
-      "phase_kr": "둔화기 (후퇴)"
+      "view_date": "2026-09-10",
+      "macro_month": "2026-09",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": 0.717,
+          "y": 1.423,
+          "status": "확정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": -0.023,
+          "y": -0.7,
+          "status": "확정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": -0.556,
+          "y": -0.216,
+          "status": "확정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": 0.413,
+          "y": 1.672,
+          "status": "확정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": -0.096,
+          "y": -0.41,
+          "status": "확정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": -1.176,
+          "y": -1.132,
+          "status": "확정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": -1.537,
+          "y": -0.184,
+          "status": "확정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": 0.231,
+          "y": 0.842,
+          "status": "확정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": -0.367,
+          "y": 0.297,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": 0.748,
+          "y": 1.421,
+          "status": "확정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     },
     {
-      "date": "2025-09",
-      "level": 100.15,
-      "momentum": 0.129,
-      "phase": "Expansion",
-      "phase_kr": "확장기 (호황)"
+      "view_date": "2026-10-10",
+      "macro_month": "2026-10",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": -0.018,
+          "y": 1.405,
+          "status": "확정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": 0.435,
+          "y": -0.266,
+          "status": "확정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": 0.556,
+          "y": 0.34,
+          "status": "확정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": 0.124,
+          "y": 1.796,
+          "status": "확정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": 0.14,
+          "y": -0.27,
+          "status": "확정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": 1.664,
+          "y": 0.532,
+          "status": "확정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": -1.119,
+          "y": -1.303,
+          "status": "확정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": 0.414,
+          "y": 1.256,
+          "status": "확정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": 0.141,
+          "y": 0.438,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": 0.746,
+          "y": 2.167,
+          "status": "확정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     },
     {
-      "date": "2025-10",
-      "level": 99.93,
-      "momentum": -0.223,
-      "phase": "Recession",
-      "phase_kr": "침체기 (수축)"
-    },
-    {
-      "date": "2025-11",
-      "level": 99.69,
-      "momentum": -0.237,
-      "phase": "Recession",
-      "phase_kr": "침체기 (수축)"
-    },
-    {
-      "date": "2025-12",
-      "level": 99.38,
-      "momentum": -0.315,
-      "phase": "Recession",
-      "phase_kr": "침체기 (수축)"
-    },
-    {
-      "date": "2026-01",
-      "level": 99.43,
-      "momentum": 0.055,
-      "phase": "Recovery",
-      "phase_kr": "회복기 (반등)"
-    },
-    {
-      "date": "2026-02",
-      "level": 99.55,
-      "momentum": 0.118,
-      "phase": "Recovery",
-      "phase_kr": "회복기 (반등)"
-    },
-    {
-      "date": "2026-03",
-      "level": 99.69,
-      "momentum": 0.145,
-      "phase": "Recovery",
-      "phase_kr": "회복기 (반등)"
-    },
-    {
-      "date": "2026-04",
-      "level": 100.06,
-      "momentum": 0.361,
-      "phase": "Expansion",
-      "phase_kr": "확장기 (호황)"
-    },
-    {
-      "date": "2026-05",
-      "level": 100.03,
-      "momentum": -0.026,
-      "phase": "Slowdown",
-      "phase_kr": "둔화기 (후퇴)"
-    },
-    {
-      "date": "2026-06",
-      "level": 99.68,
-      "momentum": -0.349,
-      "phase": "Recession",
-      "phase_kr": "침체기 (수축)"
-    },
-    {
-      "date": "2026-07",
-      "level": 99.84,
-      "momentum": 0.155,
-      "phase": "Recovery",
-      "phase_kr": "회복기 (반등)"
-    },
-    {
-      "date": "2026-08",
-      "level": 100.17,
-      "momentum": 0.33,
-      "phase": "Expansion",
-      "phase_kr": "확장기 (호황)"
-    },
-    {
-      "date": "2026-09",
-      "level": 100.26,
-      "momentum": 0.096,
-      "phase": "Expansion",
-      "phase_kr": "확장기 (호황)"
-    },
-    {
-      "date": "2026-10",
-      "level": 100.52,
-      "momentum": 0.258,
-      "phase": "Expansion",
-      "phase_kr": "확장기 (호황)"
+      "view_date": "2026-11-10",
+      "macro_month": "2026-11",
+      "clock": [
+        {
+          "id": "INDPRO",
+          "name": "산업생산",
+          "x": 0.181,
+          "y": 1.586,
+          "status": "추정치"
+        },
+        {
+          "id": "PAYEMS",
+          "name": "비농업고용",
+          "x": -0.059,
+          "y": -0.324,
+          "status": "추정치"
+        },
+        {
+          "id": "UNRATE",
+          "name": "실업률(역)",
+          "x": 0.0,
+          "y": 0.34,
+          "status": "추정치"
+        },
+        {
+          "id": "RSAFS",
+          "name": "소매판매",
+          "x": -0.372,
+          "y": 1.424,
+          "status": "추정치"
+        },
+        {
+          "id": "UMCSENT",
+          "name": "소비자심리",
+          "x": 0.284,
+          "y": 0.014,
+          "status": "추정치"
+        },
+        {
+          "id": "HOUST",
+          "name": "주택착공",
+          "x": -0.476,
+          "y": 0.056,
+          "status": "추정치"
+        },
+        {
+          "id": "PERMIT",
+          "name": "건축허가",
+          "x": 0.054,
+          "y": -1.249,
+          "status": "추정치"
+        },
+        {
+          "id": "DGORDER",
+          "name": "내구재주문",
+          "x": -0.924,
+          "y": 0.332,
+          "status": "추정치"
+        },
+        {
+          "id": "T10Y2Y",
+          "name": "장단기금리차",
+          "x": -0.254,
+          "y": 0.184,
+          "status": "확정치"
+        },
+        {
+          "id": "CPIAUCSL",
+          "name": "소비자물가",
+          "x": -0.538,
+          "y": 1.629,
+          "status": "추정치"
+        }
+      ],
+      "etfs": [
+        {
+          "ticker": "XLK",
+          "name": "기술",
+          "phase": "상승기",
+          "current_price": 156.98,
+          "mom_pct": -17.81
+        },
+        {
+          "ticker": "XLI",
+          "name": "산업재",
+          "phase": "상승기",
+          "current_price": 164.48,
+          "mom_pct": -2.38
+        },
+        {
+          "ticker": "XLY",
+          "name": "임의소비재",
+          "phase": "회복기",
+          "current_price": 118.65,
+          "mom_pct": 2.88
+        },
+        {
+          "ticker": "XLF",
+          "name": "금융",
+          "phase": "회복기",
+          "current_price": 56.97,
+          "mom_pct": 1.5
+        },
+        {
+          "ticker": "XLE",
+          "name": "에너지",
+          "phase": "하강기",
+          "current_price": 62.02,
+          "mom_pct": -9.39
+        },
+        {
+          "ticker": "XLP",
+          "name": "필수소비재",
+          "phase": "하강기",
+          "current_price": 92.34,
+          "mom_pct": 6.33
+        },
+        {
+          "ticker": "XLV",
+          "name": "헬스케어",
+          "phase": "수축기",
+          "current_price": 183.31,
+          "mom_pct": 2.0
+        },
+        {
+          "ticker": "XLU",
+          "name": "유틸리티",
+          "phase": "수축기",
+          "current_price": 43.62,
+          "mom_pct": 2.66
+        }
+      ]
     }
   ]
 }
