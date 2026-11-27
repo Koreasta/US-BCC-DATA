@@ -1,9 +1,17 @@
 {
-  "updated_at": "2026-11-27 16:34:19 UTC",
+  "updated_at": "2026-11-27 16:48:07 UTC",
   "timeline": [
     {
       "view_date": "2018-07-10",
       "macro_month": "2018-07",
+      "rates_fx": {
+        "as_of_date": "2018-07-10",
+        "us_rate": 2.0,
+        "kr_rate": 1.65,
+        "spread": -0.35,
+        "usd_krw": 1113.81,
+        "fx_mom_pct": 0.0
+      },
       "summary": {
         "avg_x": 0.172,
         "avg_y": 0.226,
@@ -380,6 +388,14 @@
     {
       "view_date": "2018-08-10",
       "macro_month": "2018-08",
+      "rates_fx": {
+        "as_of_date": "2018-08-10",
+        "us_rate": 2.0,
+        "kr_rate": 1.65,
+        "spread": -0.35,
+        "usd_krw": 1130.19,
+        "fx_mom_pct": 1.47
+      },
       "summary": {
         "avg_x": -0.001,
         "avg_y": 0.225,
@@ -756,6 +772,14 @@
     {
       "view_date": "2018-09-10",
       "macro_month": "2018-09",
+      "rates_fx": {
+        "as_of_date": "2018-09-10",
+        "us_rate": 2.0,
+        "kr_rate": 1.65,
+        "spread": -0.35,
+        "usd_krw": 1127.9,
+        "fx_mom_pct": -0.2
+      },
       "summary": {
         "avg_x": -0.017,
         "avg_y": 0.208,
@@ -1132,6 +1156,14 @@
     {
       "view_date": "2018-10-10",
       "macro_month": "2018-10",
+      "rates_fx": {
+        "as_of_date": "2018-10-10",
+        "us_rate": 2.25,
+        "kr_rate": 1.68,
+        "spread": -0.57,
+        "usd_krw": 1138.9,
+        "fx_mom_pct": 0.98
+      },
       "summary": {
         "avg_x": -0.241,
         "avg_y": -0.032,
@@ -1508,6 +1540,14 @@
     {
       "view_date": "2018-11-10",
       "macro_month": "2018-11",
+      "rates_fx": {
+        "as_of_date": "2018-11-10",
+        "us_rate": 2.25,
+        "kr_rate": 1.71,
+        "spread": -0.54,
+        "usd_krw": 1131.4,
+        "fx_mom_pct": -0.66
+      },
       "summary": {
         "avg_x": -0.003,
         "avg_y": -0.035,
@@ -1884,6 +1924,14 @@
     {
       "view_date": "2018-12-10",
       "macro_month": "2018-12",
+      "rates_fx": {
+        "as_of_date": "2018-12-10",
+        "us_rate": 2.25,
+        "kr_rate": 1.91,
+        "spread": -0.34,
+        "usd_krw": 1128.3,
+        "fx_mom_pct": -0.27
+      },
       "summary": {
         "avg_x": -0.088,
         "avg_y": -0.124,
@@ -2012,7 +2060,7 @@
           "name": "산업재",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 56.84,
+          "current_price": 56.85,
           "mom_pct": -10.66
         },
         {
@@ -2260,6 +2308,14 @@
     {
       "view_date": "2019-01-10",
       "macro_month": "2019-01",
+      "rates_fx": {
+        "as_of_date": "2019-01-10",
+        "us_rate": 2.5,
+        "kr_rate": 1.87,
+        "spread": -0.63,
+        "usd_krw": 1116.1,
+        "fx_mom_pct": -1.08
+      },
       "summary": {
         "avg_x": -0.088,
         "avg_y": -0.211,
@@ -2636,6 +2692,14 @@
     {
       "view_date": "2019-02-10",
       "macro_month": "2019-02",
+      "rates_fx": {
+        "as_of_date": "2019-02-10",
+        "us_rate": 2.5,
+        "kr_rate": 1.87,
+        "spread": -0.63,
+        "usd_krw": 1123.14,
+        "fx_mom_pct": 0.63
+      },
       "summary": {
         "avg_x": -0.117,
         "avg_y": -0.329,
@@ -3012,6 +3076,14 @@
     {
       "view_date": "2019-03-10",
       "macro_month": "2019-03",
+      "rates_fx": {
+        "as_of_date": "2019-03-10",
+        "us_rate": 2.5,
+        "kr_rate": 1.9,
+        "spread": -0.6,
+        "usd_krw": 1131.74,
+        "fx_mom_pct": 0.77
+      },
       "summary": {
         "avg_x": 0.037,
         "avg_y": -0.291,
@@ -3388,6 +3460,14 @@
     {
       "view_date": "2019-04-10",
       "macro_month": "2019-04",
+      "rates_fx": {
+        "as_of_date": "2019-04-10",
+        "us_rate": 2.5,
+        "kr_rate": 1.86,
+        "spread": -0.64,
+        "usd_krw": 1137.26,
+        "fx_mom_pct": 0.49
+      },
       "summary": {
         "avg_x": 0.044,
         "avg_y": -0.248,
@@ -3764,6 +3844,14 @@
     {
       "view_date": "2019-05-10",
       "macro_month": "2019-05",
+      "rates_fx": {
+        "as_of_date": "2019-05-10",
+        "us_rate": 2.5,
+        "kr_rate": 1.84,
+        "spread": -0.66,
+        "usd_krw": 1176.62,
+        "fx_mom_pct": 3.46
+      },
       "summary": {
         "avg_x": 0.01,
         "avg_y": -0.237,
@@ -4140,6 +4228,14 @@
     {
       "view_date": "2019-06-10",
       "macro_month": "2019-06",
+      "rates_fx": {
+        "as_of_date": "2019-06-10",
+        "us_rate": 2.5,
+        "kr_rate": 1.8,
+        "spread": -0.7,
+        "usd_krw": 1185.01,
+        "fx_mom_pct": 0.71
+      },
       "summary": {
         "avg_x": 0.009,
         "avg_y": -0.229,
@@ -4516,6 +4612,14 @@
     {
       "view_date": "2019-07-10",
       "macro_month": "2019-07",
+      "rates_fx": {
+        "as_of_date": "2019-07-10",
+        "us_rate": 2.5,
+        "kr_rate": 1.68,
+        "spread": -0.82,
+        "usd_krw": 1181.58,
+        "fx_mom_pct": -0.29
+      },
       "summary": {
         "avg_x": 0.082,
         "avg_y": -0.147,
@@ -4892,6 +4996,14 @@
     {
       "view_date": "2019-08-10",
       "macro_month": "2019-08",
+      "rates_fx": {
+        "as_of_date": "2019-08-10",
+        "us_rate": 2.25,
+        "kr_rate": 1.49,
+        "spread": -0.76,
+        "usd_krw": 1214.15,
+        "fx_mom_pct": 2.76
+      },
       "summary": {
         "avg_x": 0.04,
         "avg_y": -0.106,
@@ -5268,6 +5380,14 @@
     {
       "view_date": "2019-09-10",
       "macro_month": "2019-09",
+      "rates_fx": {
+        "as_of_date": "2019-09-10",
+        "us_rate": 2.25,
+        "kr_rate": 1.54,
+        "spread": -0.71,
+        "usd_krw": 1191.22,
+        "fx_mom_pct": -1.89
+      },
       "summary": {
         "avg_x": -0.091,
         "avg_y": -0.197,
@@ -5644,6 +5764,14 @@
     {
       "view_date": "2019-10-10",
       "macro_month": "2019-10",
+      "rates_fx": {
+        "as_of_date": "2019-10-10",
+        "us_rate": 2.0,
+        "kr_rate": 1.46,
+        "spread": -0.54,
+        "usd_krw": 1190.06,
+        "fx_mom_pct": -0.1
+      },
       "summary": {
         "avg_x": 0.141,
         "avg_y": -0.057,
@@ -6020,6 +6148,14 @@
     {
       "view_date": "2019-11-10",
       "macro_month": "2019-11",
+      "rates_fx": {
+        "as_of_date": "2019-11-10",
+        "us_rate": 1.75,
+        "kr_rate": 1.52,
+        "spread": -0.23,
+        "usd_krw": 1157.14,
+        "fx_mom_pct": -2.77
+      },
       "summary": {
         "avg_x": 0.034,
         "avg_y": -0.023,
@@ -6396,6 +6532,14 @@
     {
       "view_date": "2019-12-10",
       "macro_month": "2019-12",
+      "rates_fx": {
+        "as_of_date": "2019-12-10",
+        "us_rate": 1.75,
+        "kr_rate": 1.53,
+        "spread": -0.22,
+        "usd_krw": 1191.01,
+        "fx_mom_pct": 2.93
+      },
       "summary": {
         "avg_x": 0.191,
         "avg_y": 0.169,
@@ -6772,6 +6916,14 @@
     {
       "view_date": "2020-01-10",
       "macro_month": "2020-01",
+      "rates_fx": {
+        "as_of_date": "2020-01-10",
+        "us_rate": 1.75,
+        "kr_rate": 1.47,
+        "spread": -0.28,
+        "usd_krw": 1161.18,
+        "fx_mom_pct": -2.5
+      },
       "summary": {
         "avg_x": 0.136,
         "avg_y": 0.305,
@@ -6940,7 +7092,7 @@
           "name": "커뮤니케이션",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 50.42,
+          "current_price": 50.43,
           "mom_pct": 0.52
         },
         {
@@ -7148,6 +7300,14 @@
     {
       "view_date": "2020-02-10",
       "macro_month": "2020-02",
+      "rates_fx": {
+        "as_of_date": "2020-02-10",
+        "us_rate": 1.75,
+        "kr_rate": 1.42,
+        "spread": -0.33,
+        "usd_krw": 1186.96,
+        "fx_mom_pct": 2.22
+      },
       "summary": {
         "avg_x": 0.062,
         "avg_y": 0.366,
@@ -7524,6 +7684,14 @@
     {
       "view_date": "2020-03-10",
       "macro_month": "2020-03",
+      "rates_fx": {
+        "as_of_date": "2020-03-10",
+        "us_rate": 1.25,
+        "kr_rate": 1.23,
+        "spread": -0.02,
+        "usd_krw": 1193.1,
+        "fx_mom_pct": 0.52
+      },
       "summary": {
         "avg_x": -0.952,
         "avg_y": -0.586,
@@ -7900,6 +8068,14 @@
     {
       "view_date": "2020-04-10",
       "macro_month": "2020-04",
+      "rates_fx": {
+        "as_of_date": "2020-04-10",
+        "us_rate": 0.25,
+        "kr_rate": 1.1,
+        "spread": 0.85,
+        "usd_krw": 1211.71,
+        "fx_mom_pct": 1.56
+      },
       "summary": {
         "avg_x": -2.245,
         "avg_y": -2.831,
@@ -8276,6 +8452,14 @@
     {
       "view_date": "2020-05-10",
       "macro_month": "2020-05",
+      "rates_fx": {
+        "as_of_date": "2020-05-10",
+        "us_rate": 0.25,
+        "kr_rate": 1.02,
+        "spread": 0.77,
+        "usd_krw": 1216.47,
+        "fx_mom_pct": 0.39
+      },
       "summary": {
         "avg_x": 0.644,
         "avg_y": -2.187,
@@ -8652,6 +8836,14 @@
     {
       "view_date": "2020-06-10",
       "macro_month": "2020-06",
+      "rates_fx": {
+        "as_of_date": "2020-06-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.79,
+        "spread": 0.54,
+        "usd_krw": 1189.9,
+        "fx_mom_pct": -2.18
+      },
       "summary": {
         "avg_x": 0.864,
         "avg_y": -1.323,
@@ -9028,6 +9220,14 @@
     {
       "view_date": "2020-07-10",
       "macro_month": "2020-07",
+      "rates_fx": {
+        "as_of_date": "2020-07-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.79,
+        "spread": 0.54,
+        "usd_krw": 1204.34,
+        "fx_mom_pct": 1.21
+      },
       "summary": {
         "avg_x": 0.454,
         "avg_y": -0.868,
@@ -9404,6 +9604,14 @@
     {
       "view_date": "2020-08-10",
       "macro_month": "2020-08",
+      "rates_fx": {
+        "as_of_date": "2020-08-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.68,
+        "spread": 0.43,
+        "usd_krw": 1186.28,
+        "fx_mom_pct": -1.5
+      },
       "summary": {
         "avg_x": 0.001,
         "avg_y": -0.868,
@@ -9780,6 +9988,14 @@
     {
       "view_date": "2020-09-10",
       "macro_month": "2020-09",
+      "rates_fx": {
+        "as_of_date": "2020-09-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.63,
+        "spread": 0.38,
+        "usd_krw": 1184.41,
+        "fx_mom_pct": -0.16
+      },
       "summary": {
         "avg_x": 0.32,
         "avg_y": -0.548,
@@ -10156,6 +10372,14 @@
     {
       "view_date": "2020-10-10",
       "macro_month": "2020-10",
+      "rates_fx": {
+        "as_of_date": "2020-10-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.63,
+        "spread": 0.38,
+        "usd_krw": 1143.46,
+        "fx_mom_pct": -3.46
+      },
       "summary": {
         "avg_x": 0.103,
         "avg_y": -0.445,
@@ -10532,6 +10756,14 @@
     {
       "view_date": "2020-11-10",
       "macro_month": "2020-11",
+      "rates_fx": {
+        "as_of_date": "2020-11-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.66,
+        "spread": 0.41,
+        "usd_krw": 1117.63,
+        "fx_mom_pct": -2.26
+      },
       "summary": {
         "avg_x": 0.014,
         "avg_y": -0.432,
@@ -10908,6 +11140,14 @@
     {
       "view_date": "2020-12-10",
       "macro_month": "2020-12",
+      "rates_fx": {
+        "as_of_date": "2020-12-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.66,
+        "spread": 0.41,
+        "usd_krw": 1086.83,
+        "fx_mom_pct": -2.76
+      },
       "summary": {
         "avg_x": 0.111,
         "avg_y": -0.321,
@@ -11284,6 +11524,14 @@
     {
       "view_date": "2021-01-10",
       "macro_month": "2021-01",
+      "rates_fx": {
+        "as_of_date": "2021-01-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.68,
+        "spread": 0.43,
+        "usd_krw": 1089.48,
+        "fx_mom_pct": 0.24
+      },
       "summary": {
         "avg_x": 0.12,
         "avg_y": -0.201,
@@ -11660,6 +11908,14 @@
     {
       "view_date": "2021-02-10",
       "macro_month": "2021-02",
+      "rates_fx": {
+        "as_of_date": "2021-02-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.73,
+        "spread": 0.48,
+        "usd_krw": 1106.9,
+        "fx_mom_pct": 1.6
+      },
       "summary": {
         "avg_x": -0.268,
         "avg_y": -0.469,
@@ -12036,6 +12292,14 @@
     {
       "view_date": "2021-03-10",
       "macro_month": "2021-03",
+      "rates_fx": {
+        "as_of_date": "2021-03-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.75,
+        "spread": 0.5,
+        "usd_krw": 1139.85,
+        "fx_mom_pct": 2.98
+      },
       "summary": {
         "avg_x": 1.413,
         "avg_y": 0.944,
@@ -12412,6 +12676,14 @@
     {
       "view_date": "2021-04-10",
       "macro_month": "2021-04",
+      "rates_fx": {
+        "as_of_date": "2021-04-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.74,
+        "spread": 0.49,
+        "usd_krw": 1120.84,
+        "fx_mom_pct": -1.67
+      },
       "summary": {
         "avg_x": 2.158,
         "avg_y": 3.102,
@@ -12788,6 +13060,14 @@
     {
       "view_date": "2021-05-10",
       "macro_month": "2021-05",
+      "rates_fx": {
+        "as_of_date": "2021-05-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.68,
+        "spread": 0.43,
+        "usd_krw": 1112.28,
+        "fx_mom_pct": -0.76
+      },
       "summary": {
         "avg_x": -0.836,
         "avg_y": 2.266,
@@ -13164,6 +13444,14 @@
     {
       "view_date": "2021-06-10",
       "macro_month": "2021-06",
+      "rates_fx": {
+        "as_of_date": "2021-06-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.66,
+        "spread": 0.41,
+        "usd_krw": 1114.17,
+        "fx_mom_pct": 0.17
+      },
       "summary": {
         "avg_x": -0.791,
         "avg_y": 1.475,
@@ -13540,6 +13828,14 @@
     {
       "view_date": "2021-07-10",
       "macro_month": "2021-07",
+      "rates_fx": {
+        "as_of_date": "2021-07-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.69,
+        "spread": 0.44,
+        "usd_krw": 1145.08,
+        "fx_mom_pct": 2.77
+      },
       "summary": {
         "avg_x": -0.6,
         "avg_y": 0.875,
@@ -13916,6 +14212,14 @@
     {
       "view_date": "2021-08-10",
       "macro_month": "2021-08",
+      "rates_fx": {
+        "as_of_date": "2021-08-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.77,
+        "spread": 0.52,
+        "usd_krw": 1152.5,
+        "fx_mom_pct": 0.65
+      },
       "summary": {
         "avg_x": -0.047,
         "avg_y": 0.828,
@@ -14292,6 +14596,14 @@
     {
       "view_date": "2021-09-10",
       "macro_month": "2021-09",
+      "rates_fx": {
+        "as_of_date": "2021-09-10",
+        "us_rate": 0.25,
+        "kr_rate": 0.98,
+        "spread": 0.73,
+        "usd_krw": 1169.63,
+        "fx_mom_pct": 1.49
+      },
       "summary": {
         "avg_x": -0.257,
         "avg_y": 0.571,
@@ -14668,6 +14980,14 @@
     {
       "view_date": "2021-10-10",
       "macro_month": "2021-10",
+      "rates_fx": {
+        "as_of_date": "2021-10-10",
+        "us_rate": 0.25,
+        "kr_rate": 1.08,
+        "spread": 0.83,
+        "usd_krw": 1194.58,
+        "fx_mom_pct": 2.13
+      },
       "summary": {
         "avg_x": 0.101,
         "avg_y": 0.671,
@@ -15044,6 +15364,14 @@
     {
       "view_date": "2021-11-10",
       "macro_month": "2021-11",
+      "rates_fx": {
+        "as_of_date": "2021-11-10",
+        "us_rate": 0.25,
+        "kr_rate": 1.17,
+        "spread": 0.92,
+        "usd_krw": 1181.16,
+        "fx_mom_pct": -1.12
+      },
       "summary": {
         "avg_x": 0.148,
         "avg_y": 0.819,
@@ -15420,6 +15748,14 @@
     {
       "view_date": "2021-12-10",
       "macro_month": "2021-12",
+      "rates_fx": {
+        "as_of_date": "2021-12-10",
+        "us_rate": 0.25,
+        "kr_rate": 1.27,
+        "spread": 1.02,
+        "usd_krw": 1180.99,
+        "fx_mom_pct": -0.01
+      },
       "summary": {
         "avg_x": -0.07,
         "avg_y": 0.75,
@@ -15796,6 +16132,14 @@
     {
       "view_date": "2022-01-10",
       "macro_month": "2022-01",
+      "rates_fx": {
+        "as_of_date": "2022-01-10",
+        "us_rate": 0.25,
+        "kr_rate": 1.39,
+        "spread": 1.14,
+        "usd_krw": 1199.13,
+        "fx_mom_pct": 1.54
+      },
       "summary": {
         "avg_x": -0.13,
         "avg_y": 0.62,
@@ -16172,6 +16516,14 @@
     {
       "view_date": "2022-02-10",
       "macro_month": "2022-02",
+      "rates_fx": {
+        "as_of_date": "2022-02-10",
+        "us_rate": 0.25,
+        "kr_rate": 1.5,
+        "spread": 1.25,
+        "usd_krw": 1196.31,
+        "fx_mom_pct": -0.24
+      },
       "summary": {
         "avg_x": 0.277,
         "avg_y": 0.897,
@@ -16548,6 +16900,14 @@
     {
       "view_date": "2022-03-10",
       "macro_month": "2022-03",
+      "rates_fx": {
+        "as_of_date": "2022-03-10",
+        "us_rate": 0.25,
+        "kr_rate": 1.5,
+        "spread": 1.25,
+        "usd_krw": 1228.21,
+        "fx_mom_pct": 2.67
+      },
       "summary": {
         "avg_x": -0.466,
         "avg_y": 0.431,
@@ -16669,7 +17029,7 @@
           "phase": "상승기",
           "is_benchmark": false,
           "current_price": 76.87,
-          "mom_pct": 3.35
+          "mom_pct": 3.34
         },
         {
           "ticker": "XLI",
@@ -16924,6 +17284,14 @@
     {
       "view_date": "2022-04-10",
       "macro_month": "2022-04",
+      "rates_fx": {
+        "as_of_date": "2022-04-10",
+        "us_rate": 0.5,
+        "kr_rate": 1.64,
+        "spread": 1.14,
+        "usd_krw": 1225.13,
+        "fx_mom_pct": -0.25
+      },
       "summary": {
         "avg_x": 0.17,
         "avg_y": 0.601,
@@ -17300,6 +17668,14 @@
     {
       "view_date": "2022-05-10",
       "macro_month": "2022-05",
+      "rates_fx": {
+        "as_of_date": "2022-05-10",
+        "us_rate": 1.0,
+        "kr_rate": 1.77,
+        "spread": 0.77,
+        "usd_krw": 1275.02,
+        "fx_mom_pct": 4.07
+      },
       "summary": {
         "avg_x": -0.255,
         "avg_y": 0.346,
@@ -17519,7 +17895,7 @@
           "phase": "상승기",
           "is_benchmark": false,
           "current_price": 23.97,
-          "mom_pct": 9.29
+          "mom_pct": 9.3
         },
         {
           "ticker": "DBC",
@@ -17545,7 +17921,7 @@
           "phase": "상승기",
           "is_benchmark": false,
           "current_price": 23.97,
-          "mom_pct": 9.29
+          "mom_pct": 9.3
         },
         {
           "ticker": "DBO",
@@ -17676,6 +18052,14 @@
     {
       "view_date": "2022-06-10",
       "macro_month": "2022-06",
+      "rates_fx": {
+        "as_of_date": "2022-06-10",
+        "us_rate": 1.0,
+        "kr_rate": 1.99,
+        "spread": 0.99,
+        "usd_krw": 1268.01,
+        "fx_mom_pct": -0.55
+      },
       "summary": {
         "avg_x": -0.099,
         "avg_y": 0.247,
@@ -18052,6 +18436,14 @@
     {
       "view_date": "2022-07-10",
       "macro_month": "2022-07",
+      "rates_fx": {
+        "as_of_date": "2022-07-10",
+        "us_rate": 1.75,
+        "kr_rate": 2.41,
+        "spread": 0.66,
+        "usd_krw": 1299.51,
+        "fx_mom_pct": 2.48
+      },
       "summary": {
         "avg_x": -0.118,
         "avg_y": 0.129,
@@ -18428,6 +18820,14 @@
     {
       "view_date": "2022-08-10",
       "macro_month": "2022-08",
+      "rates_fx": {
+        "as_of_date": "2022-08-10",
+        "us_rate": 2.5,
+        "kr_rate": 2.79,
+        "spread": 0.29,
+        "usd_krw": 1310.54,
+        "fx_mom_pct": 0.85
+      },
       "summary": {
         "avg_x": -0.002,
         "avg_y": 0.126,
@@ -18804,6 +19204,14 @@
     {
       "view_date": "2022-09-10",
       "macro_month": "2022-09",
+      "rates_fx": {
+        "as_of_date": "2022-09-10",
+        "us_rate": 2.5,
+        "kr_rate": 3.01,
+        "spread": 0.51,
+        "usd_krw": 1376.74,
+        "fx_mom_pct": 5.05
+      },
       "summary": {
         "avg_x": 0.065,
         "avg_y": 0.192,
@@ -19180,6 +19588,14 @@
     {
       "view_date": "2022-10-10",
       "macro_month": "2022-10",
+      "rates_fx": {
+        "as_of_date": "2022-10-10",
+        "us_rate": 3.25,
+        "kr_rate": 3.69,
+        "spread": 0.44,
+        "usd_krw": 1412.54,
+        "fx_mom_pct": 2.6
+      },
       "summary": {
         "avg_x": -0.116,
         "avg_y": 0.075,
@@ -19556,6 +19972,14 @@
     {
       "view_date": "2022-11-10",
       "macro_month": "2022-11",
+      "rates_fx": {
+        "as_of_date": "2022-11-10",
+        "us_rate": 4.0,
+        "kr_rate": 3.99,
+        "spread": -0.01,
+        "usd_krw": 1377.52,
+        "fx_mom_pct": -2.48
+      },
       "summary": {
         "avg_x": -0.355,
         "avg_y": -0.28,
@@ -19932,6 +20356,14 @@
     {
       "view_date": "2022-12-10",
       "macro_month": "2022-12",
+      "rates_fx": {
+        "as_of_date": "2022-12-10",
+        "us_rate": 4.0,
+        "kr_rate": 4.02,
+        "spread": 0.02,
+        "usd_krw": 1301.61,
+        "fx_mom_pct": -5.51
+      },
       "summary": {
         "avg_x": -0.174,
         "avg_y": -0.454,
@@ -20308,6 +20740,14 @@
     {
       "view_date": "2023-01-10",
       "macro_month": "2023-01",
+      "rates_fx": {
+        "as_of_date": "2023-01-10",
+        "us_rate": 4.5,
+        "kr_rate": 3.8,
+        "spread": -0.7,
+        "usd_krw": 1243.83,
+        "fx_mom_pct": -4.44
+      },
       "summary": {
         "avg_x": 0.136,
         "avg_y": -0.318,
@@ -20684,6 +21124,14 @@
     {
       "view_date": "2023-02-10",
       "macro_month": "2023-02",
+      "rates_fx": {
+        "as_of_date": "2023-02-10",
+        "us_rate": 4.75,
+        "kr_rate": 3.52,
+        "spread": -1.23,
+        "usd_krw": 1264.15,
+        "fx_mom_pct": 1.63
+      },
       "summary": {
         "avg_x": 0.058,
         "avg_y": -0.26,
@@ -21060,6 +21508,14 @@
     {
       "view_date": "2023-03-10",
       "macro_month": "2023-03",
+      "rates_fx": {
+        "as_of_date": "2023-03-10",
+        "us_rate": 4.75,
+        "kr_rate": 3.61,
+        "spread": -1.14,
+        "usd_krw": 1324.51,
+        "fx_mom_pct": 4.77
+      },
       "summary": {
         "avg_x": -0.144,
         "avg_y": -0.404,
@@ -21436,6 +21892,14 @@
     {
       "view_date": "2023-04-10",
       "macro_month": "2023-04",
+      "rates_fx": {
+        "as_of_date": "2023-04-10",
+        "us_rate": 5.0,
+        "kr_rate": 3.5,
+        "spread": -1.5,
+        "usd_krw": 1319.09,
+        "fx_mom_pct": -0.41
+      },
       "summary": {
         "avg_x": -0.053,
         "avg_y": -0.457,
@@ -21812,6 +22276,14 @@
     {
       "view_date": "2023-05-10",
       "macro_month": "2023-05",
+      "rates_fx": {
+        "as_of_date": "2023-05-10",
+        "us_rate": 5.25,
+        "kr_rate": 3.64,
+        "spread": -1.61,
+        "usd_krw": 1324.48,
+        "fx_mom_pct": 0.41
+      },
       "summary": {
         "avg_x": 0.287,
         "avg_y": -0.17,
@@ -22188,6 +22660,14 @@
     {
       "view_date": "2023-06-10",
       "macro_month": "2023-06",
+      "rates_fx": {
+        "as_of_date": "2023-06-10",
+        "us_rate": 5.25,
+        "kr_rate": 3.75,
+        "spread": -1.5,
+        "usd_krw": 1291.46,
+        "fx_mom_pct": -2.49
+      },
       "summary": {
         "avg_x": -0.091,
         "avg_y": -0.262,
@@ -22564,6 +23044,14 @@
     {
       "view_date": "2023-07-10",
       "macro_month": "2023-07",
+      "rates_fx": {
+        "as_of_date": "2023-07-10",
+        "us_rate": 5.25,
+        "kr_rate": 3.75,
+        "spread": -1.5,
+        "usd_krw": 1306.45,
+        "fx_mom_pct": 1.16
+      },
       "summary": {
         "avg_x": 0.218,
         "avg_y": -0.044,
@@ -22940,6 +23428,14 @@
     {
       "view_date": "2023-08-10",
       "macro_month": "2023-08",
+      "rates_fx": {
+        "as_of_date": "2023-08-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.7,
+        "spread": -1.8,
+        "usd_krw": 1315.54,
+        "fx_mom_pct": 0.7
+      },
       "summary": {
         "avg_x": -0.12,
         "avg_y": -0.164,
@@ -23316,6 +23812,14 @@
     {
       "view_date": "2023-09-10",
       "macro_month": "2023-09",
+      "rates_fx": {
+        "as_of_date": "2023-09-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.76,
+        "spread": -1.74,
+        "usd_krw": 1332.83,
+        "fx_mom_pct": 1.31
+      },
       "summary": {
         "avg_x": 0.036,
         "avg_y": -0.129,
@@ -23692,6 +24196,14 @@
     {
       "view_date": "2023-10-10",
       "macro_month": "2023-10",
+      "rates_fx": {
+        "as_of_date": "2023-10-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.82,
+        "spread": -1.68,
+        "usd_krw": 1349.79,
+        "fx_mom_pct": 1.27
+      },
       "summary": {
         "avg_x": -0.103,
         "avg_y": -0.231,
@@ -24068,6 +24580,14 @@
     {
       "view_date": "2023-11-10",
       "macro_month": "2023-11",
+      "rates_fx": {
+        "as_of_date": "2023-11-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.83,
+        "spread": -1.67,
+        "usd_krw": 1309.89,
+        "fx_mom_pct": -2.96
+      },
       "summary": {
         "avg_x": 0.274,
         "avg_y": 0.043,
@@ -24444,6 +24964,14 @@
     {
       "view_date": "2023-12-10",
       "macro_month": "2023-12",
+      "rates_fx": {
+        "as_of_date": "2023-12-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.83,
+        "spread": -1.67,
+        "usd_krw": 1307.11,
+        "fx_mom_pct": -0.21
+      },
       "summary": {
         "avg_x": 0.142,
         "avg_y": 0.184,
@@ -24820,6 +25348,14 @@
     {
       "view_date": "2024-01-10",
       "macro_month": "2024-01",
+      "rates_fx": {
+        "as_of_date": "2024-01-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.74,
+        "spread": -1.76,
+        "usd_krw": 1320.42,
+        "fx_mom_pct": 1.02
+      },
       "summary": {
         "avg_x": -0.224,
         "avg_y": -0.039,
@@ -25196,6 +25732,14 @@
     {
       "view_date": "2024-02-10",
       "macro_month": "2024-02",
+      "rates_fx": {
+        "as_of_date": "2024-02-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.69,
+        "spread": -1.81,
+        "usd_krw": 1333.1,
+        "fx_mom_pct": 0.96
+      },
       "summary": {
         "avg_x": -0.005,
         "avg_y": -0.045,
@@ -25572,6 +26116,14 @@
     {
       "view_date": "2024-03-10",
       "macro_month": "2024-03",
+      "rates_fx": {
+        "as_of_date": "2024-03-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.65,
+        "spread": -1.85,
+        "usd_krw": 1319.28,
+        "fx_mom_pct": -1.04
+      },
       "summary": {
         "avg_x": 0.006,
         "avg_y": -0.039,
@@ -25948,6 +26500,14 @@
     {
       "view_date": "2024-04-10",
       "macro_month": "2024-04",
+      "rates_fx": {
+        "as_of_date": "2024-04-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.57,
+        "spread": -1.93,
+        "usd_krw": 1349.05,
+        "fx_mom_pct": 2.26
+      },
       "summary": {
         "avg_x": -0.034,
         "avg_y": -0.072,
@@ -26324,6 +26884,14 @@
     {
       "view_date": "2024-05-10",
       "macro_month": "2024-05",
+      "rates_fx": {
+        "as_of_date": "2024-05-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.6,
+        "spread": -1.9,
+        "usd_krw": 1367.77,
+        "fx_mom_pct": 1.39
+      },
       "summary": {
         "avg_x": -0.243,
         "avg_y": -0.316,
@@ -26700,6 +27268,14 @@
     {
       "view_date": "2024-06-10",
       "macro_month": "2024-06",
+      "rates_fx": {
+        "as_of_date": "2024-06-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.6,
+        "spread": -1.9,
+        "usd_krw": 1375.71,
+        "fx_mom_pct": 0.58
+      },
       "summary": {
         "avg_x": 0.009,
         "avg_y": -0.307,
@@ -27076,6 +27652,14 @@
     {
       "view_date": "2024-07-10",
       "macro_month": "2024-07",
+      "rates_fx": {
+        "as_of_date": "2024-07-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.54,
+        "spread": -1.96,
+        "usd_krw": 1383.42,
+        "fx_mom_pct": 0.56
+      },
       "summary": {
         "avg_x": -0.112,
         "avg_y": -0.42,
@@ -27452,6 +28036,14 @@
     {
       "view_date": "2024-08-10",
       "macro_month": "2024-08",
+      "rates_fx": {
+        "as_of_date": "2024-08-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.5,
+        "spread": -2.0,
+        "usd_krw": 1363.71,
+        "fx_mom_pct": -1.42
+      },
       "summary": {
         "avg_x": 0.164,
         "avg_y": -0.255,
@@ -27828,6 +28420,14 @@
     {
       "view_date": "2024-09-10",
       "macro_month": "2024-09",
+      "rates_fx": {
+        "as_of_date": "2024-09-10",
+        "us_rate": 5.5,
+        "kr_rate": 3.52,
+        "spread": -1.98,
+        "usd_krw": 1343.41,
+        "fx_mom_pct": -1.49
+      },
       "summary": {
         "avg_x": -0.022,
         "avg_y": -0.277,
@@ -28204,6 +28804,14 @@
     {
       "view_date": "2024-10-10",
       "macro_month": "2024-10",
+      "rates_fx": {
+        "as_of_date": "2024-10-10",
+        "us_rate": 5.0,
+        "kr_rate": 3.43,
+        "spread": -1.57,
+        "usd_krw": 1350.77,
+        "fx_mom_pct": 0.55
+      },
       "summary": {
         "avg_x": 0.138,
         "avg_y": -0.139,
@@ -28580,6 +29188,14 @@
     {
       "view_date": "2024-11-10",
       "macro_month": "2024-11",
+      "rates_fx": {
+        "as_of_date": "2024-11-10",
+        "us_rate": 4.75,
+        "kr_rate": 3.42,
+        "spread": -1.33,
+        "usd_krw": 1396.69,
+        "fx_mom_pct": 3.4
+      },
       "summary": {
         "avg_x": -0.073,
         "avg_y": -0.212,
@@ -28956,6 +29572,14 @@
     {
       "view_date": "2024-12-10",
       "macro_month": "2024-12",
+      "rates_fx": {
+        "as_of_date": "2024-12-10",
+        "us_rate": 4.75,
+        "kr_rate": 3.35,
+        "spread": -1.4,
+        "usd_krw": 1432.6,
+        "fx_mom_pct": 2.57
+      },
       "summary": {
         "avg_x": 0.063,
         "avg_y": -0.149,
@@ -29332,6 +29956,14 @@
     {
       "view_date": "2025-01-10",
       "macro_month": "2025-01",
+      "rates_fx": {
+        "as_of_date": "2025-01-10",
+        "us_rate": 4.5,
+        "kr_rate": 3.04,
+        "spread": -1.46,
+        "usd_krw": 1473.36,
+        "fx_mom_pct": 2.85
+      },
       "summary": {
         "avg_x": 0.026,
         "avg_y": -0.123,
@@ -29708,6 +30340,14 @@
     {
       "view_date": "2025-02-10",
       "macro_month": "2025-02",
+      "rates_fx": {
+        "as_of_date": "2025-02-10",
+        "us_rate": 4.5,
+        "kr_rate": 2.95,
+        "spread": -1.55,
+        "usd_krw": 1451.0,
+        "fx_mom_pct": -1.52
+      },
       "summary": {
         "avg_x": -0.148,
         "avg_y": -0.271,
@@ -30084,6 +30724,14 @@
     {
       "view_date": "2025-03-10",
       "macro_month": "2025-03",
+      "rates_fx": {
+        "as_of_date": "2025-03-10",
+        "us_rate": 4.5,
+        "kr_rate": 2.84,
+        "spread": -1.66,
+        "usd_krw": 1456.74,
+        "fx_mom_pct": 0.4
+      },
       "summary": {
         "avg_x": 0.119,
         "avg_y": -0.152,
@@ -30460,6 +31108,14 @@
     {
       "view_date": "2025-04-10",
       "macro_month": "2025-04",
+      "rates_fx": {
+        "as_of_date": "2025-04-10",
+        "us_rate": 4.5,
+        "kr_rate": 2.74,
+        "spread": -1.76,
+        "usd_krw": 1450.37,
+        "fx_mom_pct": -0.44
+      },
       "summary": {
         "avg_x": -0.098,
         "avg_y": -0.249,
@@ -30836,6 +31492,14 @@
     {
       "view_date": "2025-05-10",
       "macro_month": "2025-05",
+      "rates_fx": {
+        "as_of_date": "2025-05-10",
+        "us_rate": 4.5,
+        "kr_rate": 2.67,
+        "spread": -1.83,
+        "usd_krw": 1398.51,
+        "fx_mom_pct": -3.58
+      },
       "summary": {
         "avg_x": 0.161,
         "avg_y": -0.088,
@@ -31212,6 +31876,14 @@
     {
       "view_date": "2025-06-10",
       "macro_month": "2025-06",
+      "rates_fx": {
+        "as_of_date": "2025-06-10",
+        "us_rate": 4.5,
+        "kr_rate": 2.57,
+        "spread": -1.93,
+        "usd_krw": 1367.55,
+        "fx_mom_pct": -2.21
+      },
       "summary": {
         "avg_x": 0.056,
         "avg_y": -0.032,
@@ -31373,7 +32045,7 @@
           "phase": "회복기",
           "is_benchmark": false,
           "current_price": 39.71,
-          "mom_pct": 0.16
+          "mom_pct": 0.15
         },
         {
           "ticker": "XLC",
@@ -31588,6 +32260,14 @@
     {
       "view_date": "2025-07-10",
       "macro_month": "2025-07",
+      "rates_fx": {
+        "as_of_date": "2025-07-10",
+        "us_rate": 4.5,
+        "kr_rate": 2.51,
+        "spread": -1.99,
+        "usd_krw": 1373.37,
+        "fx_mom_pct": 0.43
+      },
       "summary": {
         "avg_x": 0.034,
         "avg_y": 0.002,
@@ -31964,6 +32644,14 @@
     {
       "view_date": "2025-08-10",
       "macro_month": "2025-08",
+      "rates_fx": {
+        "as_of_date": "2025-08-10",
+        "us_rate": 4.5,
+        "kr_rate": 2.51,
+        "spread": -1.99,
+        "usd_krw": 1389.7,
+        "fx_mom_pct": 1.19
+      },
       "summary": {
         "avg_x": -0.192,
         "avg_y": -0.19,
@@ -32340,6 +33028,14 @@
     {
       "view_date": "2025-09-10",
       "macro_month": "2025-09",
+      "rates_fx": {
+        "as_of_date": "2025-09-10",
+        "us_rate": 4.5,
+        "kr_rate": 2.56,
+        "spread": -1.94,
+        "usd_krw": 1386.97,
+        "fx_mom_pct": -0.2
+      },
       "summary": {
         "avg_x": 0.08,
         "avg_y": -0.11,
@@ -32716,6 +33412,14 @@
     {
       "view_date": "2025-10-10",
       "macro_month": "2025-10",
+      "rates_fx": {
+        "as_of_date": "2025-10-10",
+        "us_rate": 4.25,
+        "kr_rate": 2.55,
+        "spread": -1.7,
+        "usd_krw": 1428.39,
+        "fx_mom_pct": 2.99
+      },
       "summary": {
         "avg_x": -0.134,
         "avg_y": -0.244,
@@ -33092,6 +33796,14 @@
     {
       "view_date": "2025-11-10",
       "macro_month": "2025-11",
+      "rates_fx": {
+        "as_of_date": "2025-11-10",
+        "us_rate": 4.0,
+        "kr_rate": 2.69,
+        "spread": -1.31,
+        "usd_krw": 1456.34,
+        "fx_mom_pct": 1.96
+      },
       "summary": {
         "avg_x": 0.051,
         "avg_y": -0.193,
@@ -33468,6 +34180,14 @@
     {
       "view_date": "2025-12-10",
       "macro_month": "2025-12",
+      "rates_fx": {
+        "as_of_date": "2025-12-10",
+        "us_rate": 4.0,
+        "kr_rate": 2.84,
+        "spread": -1.16,
+        "usd_krw": 1470.2,
+        "fx_mom_pct": 0.95
+      },
       "summary": {
         "avg_x": -0.026,
         "avg_y": -0.219,
@@ -33844,6 +34564,14 @@
     {
       "view_date": "2026-01-10",
       "macro_month": "2026-01",
+      "rates_fx": {
+        "as_of_date": "2026-01-10",
+        "us_rate": 3.75,
+        "kr_rate": 2.7,
+        "spread": -1.05,
+        "usd_krw": 1458.61,
+        "fx_mom_pct": -0.79
+      },
       "summary": {
         "avg_x": 0.055,
         "avg_y": -0.164,
@@ -34220,6 +34948,14 @@
     {
       "view_date": "2026-02-10",
       "macro_month": "2026-02",
+      "rates_fx": {
+        "as_of_date": "2026-02-10",
+        "us_rate": 3.75,
+        "kr_rate": 2.78,
+        "spread": -0.97,
+        "usd_krw": 1456.82,
+        "fx_mom_pct": -0.12
+      },
       "summary": {
         "avg_x": 0.055,
         "avg_y": -0.109,
@@ -34596,6 +35332,14 @@
     {
       "view_date": "2026-03-10",
       "macro_month": "2026-03",
+      "rates_fx": {
+        "as_of_date": "2026-03-10",
+        "us_rate": 3.75,
+        "kr_rate": 2.82,
+        "spread": -0.93,
+        "usd_krw": 1465.29,
+        "fx_mom_pct": 0.58
+      },
       "summary": {
         "avg_x": 0.038,
         "avg_y": -0.07,
@@ -34972,6 +35716,14 @@
     {
       "view_date": "2026-04-10",
       "macro_month": "2026-04",
+      "rates_fx": {
+        "as_of_date": "2026-04-10",
+        "us_rate": 3.75,
+        "kr_rate": 2.82,
+        "spread": -0.93,
+        "usd_krw": 1483.9,
+        "fx_mom_pct": 1.27
+      },
       "summary": {
         "avg_x": 0.207,
         "avg_y": 0.136,
@@ -35348,6 +36100,14 @@
     {
       "view_date": "2026-05-10",
       "macro_month": "2026-05",
+      "rates_fx": {
+        "as_of_date": "2026-05-10",
+        "us_rate": 3.75,
+        "kr_rate": 2.82,
+        "spread": -0.93,
+        "usd_krw": 1461.06,
+        "fx_mom_pct": -1.54
+      },
       "summary": {
         "avg_x": -0.277,
         "avg_y": -0.141,
@@ -35724,6 +36484,14 @@
     {
       "view_date": "2026-06-10",
       "macro_month": "2026-06",
+      "rates_fx": {
+        "as_of_date": "2026-06-10",
+        "us_rate": 3.75,
+        "kr_rate": 2.91,
+        "spread": -0.84,
+        "usd_krw": 1519.26,
+        "fx_mom_pct": 3.98
+      },
       "summary": {
         "avg_x": 0.091,
         "avg_y": -0.049,
@@ -36100,6 +36868,14 @@
     {
       "view_date": "2026-07-10",
       "macro_month": "2026-07",
+      "rates_fx": {
+        "as_of_date": "2026-07-10",
+        "us_rate": 3.75,
+        "kr_rate": 2.91,
+        "spread": -0.84,
+        "usd_krw": 1501.06,
+        "fx_mom_pct": -1.2
+      },
       "summary": {
         "avg_x": 0.049,
         "avg_y": -0.001,
@@ -36476,6 +37252,14 @@
     {
       "view_date": "2026-08-10",
       "macro_month": "2026-08",
+      "rates_fx": {
+        "as_of_date": "2026-08-10",
+        "us_rate": 3.75,
+        "kr_rate": 2.97,
+        "spread": -0.78,
+        "usd_krw": 1417.54,
+        "fx_mom_pct": -5.56
+      },
       "summary": {
         "avg_x": 0.051,
         "avg_y": 0.05,
@@ -36852,6 +37636,14 @@
     {
       "view_date": "2026-09-10",
       "macro_month": "2026-09",
+      "rates_fx": {
+        "as_of_date": "2026-09-10",
+        "us_rate": 3.75,
+        "kr_rate": 3.17,
+        "spread": -0.58,
+        "usd_krw": 1345.63,
+        "fx_mom_pct": -5.07
+      },
       "summary": {
         "avg_x": -0.108,
         "avg_y": -0.058,
@@ -37228,6 +38020,14 @@
     {
       "view_date": "2026-10-10",
       "macro_month": "2026-10",
+      "rates_fx": {
+        "as_of_date": "2026-10-10",
+        "us_rate": 4.0,
+        "kr_rate": 3.25,
+        "spread": -0.75,
+        "usd_krw": 1342.13,
+        "fx_mom_pct": -0.26
+      },
       "summary": {
         "avg_x": 0.128,
         "avg_y": 0.07,
@@ -37604,6 +38404,14 @@
     {
       "view_date": "2026-11-10",
       "macro_month": "2026-11",
+      "rates_fx": {
+        "as_of_date": "2026-11-10",
+        "us_rate": 4.0,
+        "kr_rate": 3.25,
+        "spread": -0.75,
+        "usd_krw": 1343.78,
+        "fx_mom_pct": 0.12
+      },
       "summary": {
         "avg_x": -0.092,
         "avg_y": -0.023,
@@ -37690,24 +38498,24 @@
           "name": "커뮤니케이션",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 107.36,
-          "mom_pct": 7.47
+          "current_price": 107.32,
+          "mom_pct": 7.42
         },
         {
           "ticker": "XLY",
           "name": "임의소비재",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 119.6,
-          "mom_pct": 3.65
+          "current_price": 119.76,
+          "mom_pct": 3.8
         },
         {
           "ticker": "XLP",
           "name": "필수소비재",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 92.36,
-          "mom_pct": 3.29
+          "current_price": 92.54,
+          "mom_pct": 3.49
         }
       ],
       "etfs": [
@@ -37716,96 +38524,96 @@
           "name": "S&P 500 지수",
           "phase": "시장 벤치마크",
           "is_benchmark": true,
-          "current_price": 726.03,
-          "mom_pct": -3.93
+          "current_price": 726.72,
+          "mom_pct": -3.84
         },
         {
           "ticker": "XLK",
           "name": "기술",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 158.86,
-          "mom_pct": -11.5
+          "current_price": 158.95,
+          "mom_pct": -11.45
         },
         {
           "ticker": "XLI",
           "name": "산업재",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 165.1,
-          "mom_pct": -1.37
+          "current_price": 165.35,
+          "mom_pct": -1.22
         },
         {
           "ticker": "XLB",
           "name": "소재",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 51.94,
-          "mom_pct": -1.51
+          "current_price": 52.04,
+          "mom_pct": -1.33
         },
         {
           "ticker": "XLY",
           "name": "임의소비재",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 119.6,
-          "mom_pct": 3.65
+          "current_price": 119.76,
+          "mom_pct": 3.8
         },
         {
           "ticker": "XLF",
           "name": "금융",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 57.19,
-          "mom_pct": 1.19
+          "current_price": 57.24,
+          "mom_pct": 1.28
         },
         {
           "ticker": "XLRE",
           "name": "부동산",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 44.04,
-          "mom_pct": 2.02
+          "current_price": 44.12,
+          "mom_pct": 2.21
         },
         {
           "ticker": "XLC",
           "name": "커뮤니케이션",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 107.36,
-          "mom_pct": 7.47
+          "current_price": 107.32,
+          "mom_pct": 7.42
         },
         {
           "ticker": "XLE",
           "name": "에너지",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 61.83,
-          "mom_pct": -11.7
+          "current_price": 61.85,
+          "mom_pct": -11.67
         },
         {
           "ticker": "XLP",
           "name": "필수소비재",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 92.36,
-          "mom_pct": 3.29
+          "current_price": 92.54,
+          "mom_pct": 3.49
         },
         {
           "ticker": "XLV",
           "name": "헬스케어",
           "phase": "수축기",
           "is_benchmark": false,
-          "current_price": 183.8,
-          "mom_pct": -0.58
+          "current_price": 184.07,
+          "mom_pct": -0.44
         },
         {
           "ticker": "XLU",
           "name": "유틸리티",
           "phase": "수축기",
           "is_benchmark": false,
-          "current_price": 43.63,
-          "mom_pct": 0.46
+          "current_price": 43.72,
+          "mom_pct": 0.67
         }
       ],
       "top3_commodities": [
@@ -37814,8 +38622,8 @@
           "name": "농산물 (곡물·소프트)",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 26.78,
-          "mom_pct": -0.39
+          "current_price": 26.8,
+          "mom_pct": -0.35
         },
         {
           "ticker": "DBP",
@@ -37830,8 +38638,8 @@
           "name": "산업용 금속 (구리·알루미늄)",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 22.47,
-          "mom_pct": -9.52
+          "current_price": 22.49,
+          "mom_pct": -9.44
         }
       ],
       "commodities": [
@@ -37840,32 +38648,32 @@
           "name": "종합 원자재",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 29.55,
-          "mom_pct": -12.09
+          "current_price": 29.53,
+          "mom_pct": -12.12
         },
         {
           "ticker": "DBE",
           "name": "에너지 (원유·가스)",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 34.09,
-          "mom_pct": -16.47
+          "current_price": 33.94,
+          "mom_pct": -16.85
         },
         {
           "ticker": "DBO",
           "name": "WTI 원유",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 22.34,
-          "mom_pct": -17.49
+          "current_price": 22.32,
+          "mom_pct": -17.58
         },
         {
           "ticker": "DBB",
           "name": "산업용 금속 (구리·알루미늄)",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 22.47,
-          "mom_pct": -9.52
+          "current_price": 22.49,
+          "mom_pct": -9.44
         },
         {
           "ticker": "DBP",
@@ -37880,8 +38688,8 @@
           "name": "농산물 (곡물·소프트)",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 26.78,
-          "mom_pct": -0.39
+          "current_price": 26.8,
+          "mom_pct": -0.35
         }
       ],
       "top3_commodity_details": [
@@ -37890,24 +38698,24 @@
           "name": "천연가스 (AUM 1위)",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 9.83,
-          "mom_pct": 8.26
+          "current_price": 9.84,
+          "mom_pct": 8.41
         },
         {
           "ticker": "DBA",
           "name": "농산물 종합 (AUM 1위)",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 26.79,
-          "mom_pct": -0.37
+          "current_price": 26.8,
+          "mom_pct": -0.35
         },
         {
           "ticker": "GLD",
           "name": "금 현물 (AUM 1위)",
           "phase": "수축기·하강기",
           "is_benchmark": false,
-          "current_price": 332.21,
-          "mom_pct": -6.62
+          "current_price": 332.57,
+          "mom_pct": -6.52
         }
       ],
       "commodity_details": [
@@ -37924,32 +38732,32 @@
           "name": "WTI 원유 (AUM 1위)",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 138.08,
-          "mom_pct": -18.21
+          "current_price": 137.9,
+          "mom_pct": -18.32
         },
         {
           "ticker": "UNG",
           "name": "천연가스 (AUM 1위)",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 9.83,
-          "mom_pct": 8.26
+          "current_price": 9.84,
+          "mom_pct": 8.41
         },
         {
           "ticker": "GLD",
           "name": "금 현물 (AUM 1위)",
           "phase": "수축기·하강기",
           "is_benchmark": false,
-          "current_price": 332.21,
-          "mom_pct": -6.62
+          "current_price": 332.57,
+          "mom_pct": -6.52
         },
         {
           "ticker": "SLV",
           "name": "은 현물 (AUM 1위)",
           "phase": "하강기·수축기",
           "is_benchmark": false,
-          "current_price": 39.12,
-          "mom_pct": -12.28
+          "current_price": 39.22,
+          "mom_pct": -12.06
         },
         {
           "ticker": "CPER",
@@ -37957,23 +38765,23 @@
           "phase": "회복기",
           "is_benchmark": false,
           "current_price": 33.17,
-          "mom_pct": -14.94
+          "mom_pct": -14.91
         },
         {
           "ticker": "DBB",
           "name": "비철금속 종합 (AUM 1위)",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 22.47,
-          "mom_pct": -9.52
+          "current_price": 22.49,
+          "mom_pct": -9.44
         },
         {
           "ticker": "DBA",
           "name": "농산물 종합 (AUM 1위)",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 26.79,
-          "mom_pct": -0.37
+          "current_price": 26.8,
+          "mom_pct": -0.35
         }
       ]
     }
