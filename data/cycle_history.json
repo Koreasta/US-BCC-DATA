@@ -1,9 +1,50 @@
 {
-  "updated_at": "2026-11-27 16:48:07 UTC",
+  "updated_at": "2026-11-27 17:51:45 UTC",
   "timeline": [
     {
       "view_date": "2018-07-10",
       "macro_month": "2018-07",
+      "yield_curve": {
+        "as_of_date": "2018-07-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 1.99
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.36
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.59
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.77
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.83
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.87
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.91
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.97
+          }
+        ],
+        "spread_10_2": 0.28,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2018-07-10",
         "us_rate": 2.0,
@@ -388,6 +429,47 @@
     {
       "view_date": "2018-08-10",
       "macro_month": "2018-08",
+      "yield_curve": {
+        "as_of_date": "2018-08-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.05
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.42
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.61
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.75
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.82
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.87
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.96
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.03
+          }
+        ],
+        "spread_10_2": 0.26,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2018-08-10",
         "us_rate": 2.0,
@@ -772,6 +854,47 @@
     {
       "view_date": "2018-09-10",
       "macro_month": "2018-09",
+      "yield_curve": {
+        "as_of_date": "2018-09-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.14
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.54
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.73
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.83
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.89
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.94
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.02
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.09
+          }
+        ],
+        "spread_10_2": 0.21,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2018-09-10",
         "us_rate": 2.0,
@@ -1156,6 +1279,47 @@
     {
       "view_date": "2018-10-10",
       "macro_month": "2018-10",
+      "yield_curve": {
+        "as_of_date": "2018-10-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.27
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.67
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.88
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.05
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.15
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.22
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.33
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.39
+          }
+        ],
+        "spread_10_2": 0.34,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2018-10-10",
         "us_rate": 2.25,
@@ -1540,6 +1704,47 @@
     {
       "view_date": "2018-11-10",
       "macro_month": "2018-11",
+      "yield_curve": {
+        "as_of_date": "2018-11-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.36
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.73
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.94
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.05
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.13
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.19
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.32
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.4
+          }
+        ],
+        "spread_10_2": 0.25,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2018-11-10",
         "us_rate": 2.25,
@@ -1924,6 +2129,47 @@
     {
       "view_date": "2018-12-10",
       "macro_month": "2018-12",
+      "yield_curve": {
+        "as_of_date": "2018-12-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.41
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.69
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.72
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.71
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.77
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.85
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.0
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.13
+          }
+        ],
+        "spread_10_2": 0.13,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2018-12-10",
         "us_rate": 2.25,
@@ -2060,7 +2306,7 @@
           "name": "산업재",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 56.85,
+          "current_price": 56.84,
           "mom_pct": -10.66
         },
         {
@@ -2308,6 +2554,47 @@
     {
       "view_date": "2019-01-10",
       "macro_month": "2019-01",
+      "yield_curve": {
+        "as_of_date": "2019-01-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.43
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.59
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.56
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.56
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.63
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.74
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.92
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.06
+          }
+        ],
+        "spread_10_2": 0.18,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-01-10",
         "us_rate": 2.5,
@@ -2692,6 +2979,47 @@
     {
       "view_date": "2019-02-10",
       "macro_month": "2019-02",
+      "yield_curve": {
+        "as_of_date": "2019-02-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.43
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.54
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.45
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.44
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.53
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.63
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.82
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.97
+          }
+        ],
+        "spread_10_2": 0.18,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-02-10",
         "us_rate": 2.5,
@@ -3076,6 +3404,47 @@
     {
       "view_date": "2019-03-10",
       "macro_month": "2019-03",
+      "yield_curve": {
+        "as_of_date": "2019-03-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.46
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.53
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.45
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.42
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.51
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.62
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.83
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.0
+          }
+        ],
+        "spread_10_2": 0.17,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-03-10",
         "us_rate": 2.5,
@@ -3460,6 +3829,47 @@
     {
       "view_date": "2019-04-10",
       "macro_month": "2019-04",
+      "yield_curve": {
+        "as_of_date": "2019-04-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.43
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.41
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.31
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.28
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.37
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.48
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.71
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.9
+          }
+        ],
+        "spread_10_2": 0.17,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-04-10",
         "us_rate": 2.5,
@@ -3844,6 +4254,47 @@
     {
       "view_date": "2019-05-10",
       "macro_month": "2019-05",
+      "yield_curve": {
+        "as_of_date": "2019-05-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.43
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.36
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.26
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.26
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.37
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.47
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.7
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.89
+          }
+        ],
+        "spread_10_2": 0.21,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-05-10",
         "us_rate": 2.5,
@@ -4228,6 +4679,47 @@
     {
       "view_date": "2019-06-10",
       "macro_month": "2019-06",
+      "yield_curve": {
+        "as_of_date": "2019-06-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.29
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.03
+          },
+          {
+            "maturity": "2Y",
+            "rate": 1.9
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.91
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.03
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.15
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.42
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.62
+          }
+        ],
+        "spread_10_2": 0.25,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-06-10",
         "us_rate": 2.5,
@@ -4612,6 +5104,47 @@
     {
       "view_date": "2019-07-10",
       "macro_month": "2019-07",
+      "yield_curve": {
+        "as_of_date": "2019-07-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.2
+          },
+          {
+            "maturity": "1Y",
+            "rate": 1.93
+          },
+          {
+            "maturity": "2Y",
+            "rate": 1.82
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.82
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.93
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.07
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.36
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.57
+          }
+        ],
+        "spread_10_2": 0.25,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-07-10",
         "us_rate": 2.5,
@@ -4996,6 +5529,47 @@
     {
       "view_date": "2019-08-10",
       "macro_month": "2019-08",
+      "yield_curve": {
+        "as_of_date": "2019-08-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.0
+          },
+          {
+            "maturity": "1Y",
+            "rate": 1.78
+          },
+          {
+            "maturity": "2Y",
+            "rate": 1.63
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.57
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.65
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.74
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.03
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.26
+          }
+        ],
+        "spread_10_2": 0.11,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-08-10",
         "us_rate": 2.25,
@@ -5380,6 +5954,47 @@
     {
       "view_date": "2019-09-10",
       "macro_month": "2019-09",
+      "yield_curve": {
+        "as_of_date": "2019-09-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 1.95
+          },
+          {
+            "maturity": "1Y",
+            "rate": 1.81
+          },
+          {
+            "maturity": "2Y",
+            "rate": 1.67
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.58
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.66
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.72
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.0
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.19
+          }
+        ],
+        "spread_10_2": 0.05,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-09-10",
         "us_rate": 2.25,
@@ -5764,6 +6379,47 @@
     {
       "view_date": "2019-10-10",
       "macro_month": "2019-10",
+      "yield_curve": {
+        "as_of_date": "2019-10-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 1.68
+          },
+          {
+            "maturity": "1Y",
+            "rate": 1.63
+          },
+          {
+            "maturity": "2Y",
+            "rate": 1.53
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.48
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.57
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.67
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.96
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.16
+          }
+        ],
+        "spread_10_2": 0.14,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-10-10",
         "us_rate": 2.0,
@@ -6148,6 +6804,47 @@
     {
       "view_date": "2019-11-10",
       "macro_month": "2019-11",
+      "yield_curve": {
+        "as_of_date": "2019-11-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 1.55
+          },
+          {
+            "maturity": "1Y",
+            "rate": 1.58
+          },
+          {
+            "maturity": "2Y",
+            "rate": 1.68
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.74
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.86
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.94
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.27
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.43
+          }
+        ],
+        "spread_10_2": 0.26,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-11-10",
         "us_rate": 1.75,
@@ -6532,6 +7229,47 @@
     {
       "view_date": "2019-12-10",
       "macro_month": "2019-12",
+      "yield_curve": {
+        "as_of_date": "2019-12-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 1.56
+          },
+          {
+            "maturity": "1Y",
+            "rate": 1.56
+          },
+          {
+            "maturity": "2Y",
+            "rate": 1.65
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.68
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.78
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.85
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.12
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.26
+          }
+        ],
+        "spread_10_2": 0.2,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2019-12-10",
         "us_rate": 1.75,
@@ -6916,6 +7654,47 @@
     {
       "view_date": "2020-01-10",
       "macro_month": "2020-01",
+      "yield_curve": {
+        "as_of_date": "2020-01-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 1.54
+          },
+          {
+            "maturity": "1Y",
+            "rate": 1.53
+          },
+          {
+            "maturity": "2Y",
+            "rate": 1.56
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.63
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.74
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.83
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.14
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.28
+          }
+        ],
+        "spread_10_2": 0.27,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2020-01-10",
         "us_rate": 1.75,
@@ -7092,7 +7871,7 @@
           "name": "커뮤니케이션",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 50.43,
+          "current_price": 50.42,
           "mom_pct": 0.52
         },
         {
@@ -7300,6 +8079,47 @@
     {
       "view_date": "2020-02-10",
       "macro_month": "2020-02",
+      "yield_curve": {
+        "as_of_date": "2020-02-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 1.58
+          },
+          {
+            "maturity": "1Y",
+            "rate": 1.45
+          },
+          {
+            "maturity": "2Y",
+            "rate": 1.37
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.38
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.47
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.56
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.87
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.03
+          }
+        ],
+        "spread_10_2": 0.19,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2020-02-10",
         "us_rate": 1.75,
@@ -7684,6 +8504,47 @@
     {
       "view_date": "2020-03-10",
       "macro_month": "2020-03",
+      "yield_curve": {
+        "as_of_date": "2020-03-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.44
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.43
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.5
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.63
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.73
+          },
+          {
+            "maturity": "10Y",
+            "rate": 0.76
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.16
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.28
+          }
+        ],
+        "spread_10_2": 0.26,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2020-03-10",
         "us_rate": 1.25,
@@ -8068,6 +8929,47 @@
     {
       "view_date": "2020-04-10",
       "macro_month": "2020-04",
+      "yield_curve": {
+        "as_of_date": "2020-04-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.25
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.25
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.23
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.41
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.6
+          },
+          {
+            "maturity": "10Y",
+            "rate": 0.73
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.15
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.35
+          }
+        ],
+        "spread_10_2": 0.5,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2020-04-10",
         "us_rate": 0.25,
@@ -8452,6 +9354,47 @@
     {
       "view_date": "2020-05-10",
       "macro_month": "2020-05",
+      "yield_curve": {
+        "as_of_date": "2020-05-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.12
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.15
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.16
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.33
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.53
+          },
+          {
+            "maturity": "10Y",
+            "rate": 0.69
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.12
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.39
+          }
+        ],
+        "spread_10_2": 0.53,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2020-05-10",
         "us_rate": 0.25,
@@ -8836,6 +9779,47 @@
     {
       "view_date": "2020-06-10",
       "macro_month": "2020-06",
+      "yield_curve": {
+        "as_of_date": "2020-06-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.17
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.18
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.17
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.33
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.56
+          },
+          {
+            "maturity": "10Y",
+            "rate": 0.75
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.31
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.53
+          }
+        ],
+        "spread_10_2": 0.58,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2020-06-10",
         "us_rate": 0.25,
@@ -9220,6 +10204,47 @@
     {
       "view_date": "2020-07-10",
       "macro_month": "2020-07",
+      "yield_curve": {
+        "as_of_date": "2020-07-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.13
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.15
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.16
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.3
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.49
+          },
+          {
+            "maturity": "10Y",
+            "rate": 0.65
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.12
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.33
+          }
+        ],
+        "spread_10_2": 0.49,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2020-07-10",
         "us_rate": 0.25,
@@ -9604,6 +10629,47 @@
     {
       "view_date": "2020-08-10",
       "macro_month": "2020-08",
+      "yield_curve": {
+        "as_of_date": "2020-08-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.11
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.13
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.14
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.24
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.42
+          },
+          {
+            "maturity": "10Y",
+            "rate": 0.59
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.04
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.25
+          }
+        ],
+        "spread_10_2": 0.45,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2020-08-10",
         "us_rate": 0.25,
@@ -9988,6 +11054,47 @@
     {
       "view_date": "2020-09-10",
       "macro_month": "2020-09",
+      "yield_curve": {
+        "as_of_date": "2020-09-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.12
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.15
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.14
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.26
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.46
+          },
+          {
+            "maturity": "10Y",
+            "rate": 0.68
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.22
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.43
+          }
+        ],
+        "spread_10_2": 0.54,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2020-09-10",
         "us_rate": 0.25,
@@ -10372,6 +11479,47 @@
     {
       "view_date": "2020-10-10",
       "macro_month": "2020-10",
+      "yield_curve": {
+        "as_of_date": "2020-10-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.1
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.15
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.16
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.34
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.55
+          },
+          {
+            "maturity": "10Y",
+            "rate": 0.79
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.34
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.58
+          }
+        ],
+        "spread_10_2": 0.63,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2020-10-10",
         "us_rate": 0.25,
@@ -10756,6 +11904,47 @@
     {
       "view_date": "2020-11-10",
       "macro_month": "2020-11",
+      "yield_curve": {
+        "as_of_date": "2020-11-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.1
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.12
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.19
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.46
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.72
+          },
+          {
+            "maturity": "10Y",
+            "rate": 0.98
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.53
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.75
+          }
+        ],
+        "spread_10_2": 0.79,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2020-11-10",
         "us_rate": 0.25,
@@ -11140,6 +12329,47 @@
     {
       "view_date": "2020-12-10",
       "macro_month": "2020-12",
+      "yield_curve": {
+        "as_of_date": "2020-12-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.08
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.1
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.14
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.39
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.65
+          },
+          {
+            "maturity": "10Y",
+            "rate": 0.92
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.44
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.65
+          }
+        ],
+        "spread_10_2": 0.78,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2020-12-10",
         "us_rate": 0.25,
@@ -11524,6 +12754,47 @@
     {
       "view_date": "2021-01-10",
       "macro_month": "2021-01",
+      "yield_curve": {
+        "as_of_date": "2021-01-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.08
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.1
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.14
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.49
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.81
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.13
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.67
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.87
+          }
+        ],
+        "spread_10_2": 0.99,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-01-10",
         "us_rate": 0.25,
@@ -11908,6 +13179,47 @@
     {
       "view_date": "2021-02-10",
       "macro_month": "2021-02",
+      "yield_curve": {
+        "as_of_date": "2021-02-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.05
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.07
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.11
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.46
+          },
+          {
+            "maturity": "7Y",
+            "rate": 0.8
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.15
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.75
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.92
+          }
+        ],
+        "spread_10_2": 1.04,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-02-10",
         "us_rate": 0.25,
@@ -12292,6 +13604,47 @@
     {
       "view_date": "2021-03-10",
       "macro_month": "2021-03",
+      "yield_curve": {
+        "as_of_date": "2021-03-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.04
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.08
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.16
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.8
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.2
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.53
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.15
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.24
+          }
+        ],
+        "spread_10_2": 1.37,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-03-10",
         "us_rate": 0.25,
@@ -12676,6 +14029,47 @@
     {
       "view_date": "2021-04-10",
       "macro_month": "2021-04",
+      "yield_curve": {
+        "as_of_date": "2021-04-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.02
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.06
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.16
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.87
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.33
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.67
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.23
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.34
+          }
+        ],
+        "spread_10_2": 1.51,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-04-10",
         "us_rate": 0.25,
@@ -13060,6 +14454,47 @@
     {
       "view_date": "2021-05-10",
       "macro_month": "2021-05",
+      "yield_curve": {
+        "as_of_date": "2021-05-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.02
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.05
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.16
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.8
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.27
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.63
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.2
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.32
+          }
+        ],
+        "spread_10_2": 1.47,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-05-10",
         "us_rate": 0.25,
@@ -13444,6 +14879,47 @@
     {
       "view_date": "2021-06-10",
       "macro_month": "2021-06",
+      "yield_curve": {
+        "as_of_date": "2021-06-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.03
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.05
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.14
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.73
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.14
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.45
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.07
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.15
+          }
+        ],
+        "spread_10_2": 1.31,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-06-10",
         "us_rate": 0.25,
@@ -13828,6 +15304,47 @@
     {
       "view_date": "2021-07-10",
       "macro_month": "2021-07",
+      "yield_curve": {
+        "as_of_date": "2021-07-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.06
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.08
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.23
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.79
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.12
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.37
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.91
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.99
+          }
+        ],
+        "spread_10_2": 1.14,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-07-10",
         "us_rate": 0.25,
@@ -14212,6 +15729,47 @@
     {
       "view_date": "2021-08-10",
       "macro_month": "2021-08",
+      "yield_curve": {
+        "as_of_date": "2021-08-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.05
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.08
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.24
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.82
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.12
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.36
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.9
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.99
+          }
+        ],
+        "spread_10_2": 1.12,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-08-10",
         "us_rate": 0.25,
@@ -14596,6 +16154,47 @@
     {
       "view_date": "2021-09-10",
       "macro_month": "2021-09",
+      "yield_curve": {
+        "as_of_date": "2021-09-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.05
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.08
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.23
+          },
+          {
+            "maturity": "5Y",
+            "rate": 0.82
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.12
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.35
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.86
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.94
+          }
+        ],
+        "spread_10_2": 1.12,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-09-10",
         "us_rate": 0.25,
@@ -14980,6 +16579,47 @@
     {
       "view_date": "2021-10-10",
       "macro_month": "2021-10",
+      "yield_curve": {
+        "as_of_date": "2021-10-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.05
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.09
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.32
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.05
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.39
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.61
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.11
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.16
+          }
+        ],
+        "spread_10_2": 1.29,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-10-10",
         "us_rate": 0.25,
@@ -15364,6 +17004,47 @@
     {
       "view_date": "2021-11-10",
       "macro_month": "2021-11",
+      "yield_curve": {
+        "as_of_date": "2021-11-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.05
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.17
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.51
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.23
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.45
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.56
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.96
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.92
+          }
+        ],
+        "spread_10_2": 1.05,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-11-10",
         "us_rate": 0.25,
@@ -15748,6 +17429,47 @@
     {
       "view_date": "2021-12-10",
       "macro_month": "2021-12",
+      "yield_curve": {
+        "as_of_date": "2021-12-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.06
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.27
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.67
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.25
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.42
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.48
+          },
+          {
+            "maturity": "20Y",
+            "rate": 1.91
+          },
+          {
+            "maturity": "30Y",
+            "rate": 1.88
+          }
+        ],
+        "spread_10_2": 0.81,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2021-12-10",
         "us_rate": 0.25,
@@ -16132,6 +17854,47 @@
     {
       "view_date": "2022-01-10",
       "macro_month": "2022-01",
+      "yield_curve": {
+        "as_of_date": "2022-01-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.13
+          },
+          {
+            "maturity": "1Y",
+            "rate": 0.46
+          },
+          {
+            "maturity": "2Y",
+            "rate": 0.92
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.53
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.71
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.78
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.15
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.11
+          }
+        ],
+        "spread_10_2": 0.86,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2022-01-10",
         "us_rate": 0.25,
@@ -16516,6 +18279,47 @@
     {
       "view_date": "2022-02-10",
       "macro_month": "2022-02",
+      "yield_curve": {
+        "as_of_date": "2022-02-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.4
+          },
+          {
+            "maturity": "1Y",
+            "rate": 1.14
+          },
+          {
+            "maturity": "2Y",
+            "rate": 1.61
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.96
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.03
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.03
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.37
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.3
+          }
+        ],
+        "spread_10_2": 0.42,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2022-02-10",
         "us_rate": 0.25,
@@ -16900,6 +18704,47 @@
     {
       "view_date": "2022-03-10",
       "macro_month": "2022-03",
+      "yield_curve": {
+        "as_of_date": "2022-03-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.39
+          },
+          {
+            "maturity": "1Y",
+            "rate": 1.19
+          },
+          {
+            "maturity": "2Y",
+            "rate": 1.72
+          },
+          {
+            "maturity": "5Y",
+            "rate": 1.92
+          },
+          {
+            "maturity": "7Y",
+            "rate": 1.98
+          },
+          {
+            "maturity": "10Y",
+            "rate": 1.98
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.45
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.38
+          }
+        ],
+        "spread_10_2": 0.26,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2022-03-10",
         "us_rate": 0.25,
@@ -17284,6 +19129,47 @@
     {
       "view_date": "2022-04-10",
       "macro_month": "2022-04",
+      "yield_curve": {
+        "as_of_date": "2022-04-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.7
+          },
+          {
+            "maturity": "1Y",
+            "rate": 1.81
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.53
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.76
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.79
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.72
+          },
+          {
+            "maturity": "20Y",
+            "rate": 2.94
+          },
+          {
+            "maturity": "30Y",
+            "rate": 2.76
+          }
+        ],
+        "spread_10_2": 0.19,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2022-04-10",
         "us_rate": 0.5,
@@ -17668,6 +19554,47 @@
     {
       "view_date": "2022-05-10",
       "macro_month": "2022-05",
+      "yield_curve": {
+        "as_of_date": "2022-05-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 0.89
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.01
+          },
+          {
+            "maturity": "2Y",
+            "rate": 2.62
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.91
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.99
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.99
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.31
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.12
+          }
+        ],
+        "spread_10_2": 0.37,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2022-05-10",
         "us_rate": 1.0,
@@ -17895,7 +19822,7 @@
           "phase": "상승기",
           "is_benchmark": false,
           "current_price": 23.97,
-          "mom_pct": 9.3
+          "mom_pct": 9.29
         },
         {
           "ticker": "DBC",
@@ -17921,7 +19848,7 @@
           "phase": "상승기",
           "is_benchmark": false,
           "current_price": 23.97,
-          "mom_pct": 9.3
+          "mom_pct": 9.29
         },
         {
           "ticker": "DBO",
@@ -18052,6 +19979,47 @@
     {
       "view_date": "2022-06-10",
       "macro_month": "2022-06",
+      "yield_curve": {
+        "as_of_date": "2022-06-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 1.39
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.58
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.06
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.25
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.24
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.15
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.45
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.2
+          }
+        ],
+        "spread_10_2": 0.09,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2022-06-10",
         "us_rate": 1.0,
@@ -18436,6 +20404,47 @@
     {
       "view_date": "2022-07-10",
       "macro_month": "2022-07",
+      "yield_curve": {
+        "as_of_date": "2022-07-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 1.98
+          },
+          {
+            "maturity": "1Y",
+            "rate": 2.96
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.12
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.13
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.16
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.09
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.53
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.27
+          }
+        ],
+        "spread_10_2": -0.03,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2022-07-10",
         "us_rate": 1.75,
@@ -18820,6 +20829,47 @@
     {
       "view_date": "2022-08-10",
       "macro_month": "2022-08",
+      "yield_curve": {
+        "as_of_date": "2022-08-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 2.65
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.26
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.23
+          },
+          {
+            "maturity": "5Y",
+            "rate": 2.93
+          },
+          {
+            "maturity": "7Y",
+            "rate": 2.86
+          },
+          {
+            "maturity": "10Y",
+            "rate": 2.78
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.27
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.04
+          }
+        ],
+        "spread_10_2": -0.45,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2022-08-10",
         "us_rate": 2.5,
@@ -19204,6 +21254,47 @@
     {
       "view_date": "2022-09-10",
       "macro_month": "2022-09",
+      "yield_curve": {
+        "as_of_date": "2022-09-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.08
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.67
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.56
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.45
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.42
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.33
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.71
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.47
+          }
+        ],
+        "spread_10_2": -0.23,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2022-09-10",
         "us_rate": 2.5,
@@ -19588,6 +21679,47 @@
     {
       "view_date": "2022-10-10",
       "macro_month": "2022-10",
+      "yield_curve": {
+        "as_of_date": "2022-10-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.45
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.24
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.3
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.14
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.03
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.89
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.13
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.86
+          }
+        ],
+        "spread_10_2": -0.41,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2022-10-10",
         "us_rate": 3.25,
@@ -19972,6 +22104,47 @@
     {
       "view_date": "2022-11-10",
       "macro_month": "2022-11",
+      "yield_curve": {
+        "as_of_date": "2022-11-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.28
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.59
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.34
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.95
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.89
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.82
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.24
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.03
+          }
+        ],
+        "spread_10_2": -0.52,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2022-11-10",
         "us_rate": 4.0,
@@ -20356,6 +22529,47 @@
     {
       "view_date": "2022-12-10",
       "macro_month": "2022-12",
+      "yield_curve": {
+        "as_of_date": "2022-12-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.31
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.72
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.33
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.75
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.69
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.57
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.82
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.56
+          }
+        ],
+        "spread_10_2": -0.76,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2022-12-10",
         "us_rate": 4.0,
@@ -20740,6 +22954,47 @@
     {
       "view_date": "2023-01-10",
       "macro_month": "2023-01",
+      "yield_curve": {
+        "as_of_date": "2023-01-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.73
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.74
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.24
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.72
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.67
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.61
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.91
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.74
+          }
+        ],
+        "spread_10_2": -0.63,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-01-10",
         "us_rate": 4.5,
@@ -21124,6 +23379,47 @@
     {
       "view_date": "2023-02-10",
       "macro_month": "2023-02",
+      "yield_curve": {
+        "as_of_date": "2023-02-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.79
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.89
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.5
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.93
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.86
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.74
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.96
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.83
+          }
+        ],
+        "spread_10_2": -0.76,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-02-10",
         "us_rate": 4.75,
@@ -21508,6 +23804,47 @@
     {
       "view_date": "2023-03-10",
       "macro_month": "2023-03",
+      "yield_curve": {
+        "as_of_date": "2023-03-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.01
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.9
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.6
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.96
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.86
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.7
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.9
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.7
+          }
+        ],
+        "spread_10_2": -0.9,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-03-10",
         "us_rate": 4.75,
@@ -21892,6 +24229,47 @@
     {
       "view_date": "2023-04-10",
       "macro_month": "2023-04",
+      "yield_curve": {
+        "as_of_date": "2023-04-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.08
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.65
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.0
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.52
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.47
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.41
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.74
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.62
+          }
+        ],
+        "spread_10_2": -0.59,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-04-10",
         "us_rate": 5.0,
@@ -22276,6 +24654,47 @@
     {
       "view_date": "2023-05-10",
       "macro_month": "2023-05",
+      "yield_curve": {
+        "as_of_date": "2023-05-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.24
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.7
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.9
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.37
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.4
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.43
+          },
+          {
+            "maturity": "20Y",
+            "rate": 3.88
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.8
+          }
+        ],
+        "spread_10_2": -0.47,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-05-10",
         "us_rate": 5.25,
@@ -22660,6 +25079,47 @@
     {
       "view_date": "2023-06-10",
       "macro_month": "2023-06",
+      "yield_curve": {
+        "as_of_date": "2023-06-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.37
+          },
+          {
+            "maturity": "1Y",
+            "rate": 5.17
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.59
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.92
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.84
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.75
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.05
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.89
+          }
+        ],
+        "spread_10_2": -0.84,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-06-10",
         "us_rate": 5.25,
@@ -23044,6 +25504,47 @@
     {
       "view_date": "2023-07-10",
       "macro_month": "2023-07",
+      "yield_curve": {
+        "as_of_date": "2023-07-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.48
+          },
+          {
+            "maturity": "1Y",
+            "rate": 5.38
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.85
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.25
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.14
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.01
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.24
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.05
+          }
+        ],
+        "spread_10_2": -0.84,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-07-10",
         "us_rate": 5.25,
@@ -23428,6 +25929,47 @@
     {
       "view_date": "2023-08-10",
       "macro_month": "2023-08",
+      "yield_curve": {
+        "as_of_date": "2023-08-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.54
+          },
+          {
+            "maturity": "1Y",
+            "rate": 5.33
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.82
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.21
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.17
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.09
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.41
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.24
+          }
+        ],
+        "spread_10_2": -0.73,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-08-10",
         "us_rate": 5.5,
@@ -23812,6 +26354,47 @@
     {
       "view_date": "2023-09-10",
       "macro_month": "2023-09",
+      "yield_curve": {
+        "as_of_date": "2023-09-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.55
+          },
+          {
+            "maturity": "1Y",
+            "rate": 5.42
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.98
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.39
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.35
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.26
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.52
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.33
+          }
+        ],
+        "spread_10_2": -0.72,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-09-10",
         "us_rate": 5.5,
@@ -24196,6 +26779,47 @@
     {
       "view_date": "2023-10-10",
       "macro_month": "2023-10",
+      "yield_curve": {
+        "as_of_date": "2023-10-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.61
+          },
+          {
+            "maturity": "1Y",
+            "rate": 5.37
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.96
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.62
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.66
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.66
+          },
+          {
+            "maturity": "20Y",
+            "rate": 5.03
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.85
+          }
+        ],
+        "spread_10_2": -0.3,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-10-10",
         "us_rate": 5.5,
@@ -24580,6 +27204,47 @@
     {
       "view_date": "2023-11-10",
       "macro_month": "2023-11",
+      "yield_curve": {
+        "as_of_date": "2023-11-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.53
+          },
+          {
+            "maturity": "1Y",
+            "rate": 5.38
+          },
+          {
+            "maturity": "2Y",
+            "rate": 5.04
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.65
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.68
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.61
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.93
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.73
+          }
+        ],
+        "spread_10_2": -0.43,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-11-10",
         "us_rate": 5.5,
@@ -24724,7 +27389,7 @@
           "name": "소재",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 38.9,
+          "current_price": 38.91,
           "mom_pct": 8.35
         },
         {
@@ -24964,6 +27629,47 @@
     {
       "view_date": "2023-12-10",
       "macro_month": "2023-12",
+      "yield_curve": {
+        "as_of_date": "2023-12-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.44
+          },
+          {
+            "maturity": "1Y",
+            "rate": 5.13
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.71
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.24
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.28
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.23
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.49
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.31
+          }
+        ],
+        "spread_10_2": -0.48,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2023-12-10",
         "us_rate": 5.5,
@@ -25348,6 +28054,47 @@
     {
       "view_date": "2024-01-10",
       "macro_month": "2024-01",
+      "yield_curve": {
+        "as_of_date": "2024-01-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.46
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.82
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.37
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.99
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.01
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.04
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.35
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.2
+          }
+        ],
+        "spread_10_2": -0.33,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2024-01-10",
         "us_rate": 5.5,
@@ -25732,6 +28479,47 @@
     {
       "view_date": "2024-02-10",
       "macro_month": "2024-02",
+      "yield_curve": {
+        "as_of_date": "2024-02-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.44
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.86
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.48
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.14
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.17
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.17
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.48
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.37
+          }
+        ],
+        "spread_10_2": -0.31,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2024-02-10",
         "us_rate": 5.5,
@@ -26116,6 +28904,47 @@
     {
       "view_date": "2024-03-10",
       "macro_month": "2024-03",
+      "yield_curve": {
+        "as_of_date": "2024-03-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.46
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.92
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.48
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.06
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.08
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.09
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.36
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.26
+          }
+        ],
+        "spread_10_2": -0.39,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2024-03-10",
         "us_rate": 5.5,
@@ -26500,6 +29329,47 @@
     {
       "view_date": "2024-04-10",
       "macro_month": "2024-04",
+      "yield_curve": {
+        "as_of_date": "2024-04-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.45
+          },
+          {
+            "maturity": "1Y",
+            "rate": 5.19
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.97
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.61
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.59
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.55
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.76
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.64
+          }
+        ],
+        "spread_10_2": -0.42,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2024-04-10",
         "us_rate": 5.5,
@@ -26884,6 +29754,47 @@
     {
       "view_date": "2024-05-10",
       "macro_month": "2024-05",
+      "yield_curve": {
+        "as_of_date": "2024-05-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.47
+          },
+          {
+            "maturity": "1Y",
+            "rate": 5.17
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.87
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.52
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.51
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.5
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.74
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.64
+          }
+        ],
+        "spread_10_2": -0.37,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2024-05-10",
         "us_rate": 5.5,
@@ -27268,6 +30179,47 @@
     {
       "view_date": "2024-06-10",
       "macro_month": "2024-06",
+      "yield_curve": {
+        "as_of_date": "2024-06-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.52
+          },
+          {
+            "maturity": "1Y",
+            "rate": 5.16
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.87
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.48
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.47
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.47
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.68
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.59
+          }
+        ],
+        "spread_10_2": -0.4,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2024-06-10",
         "us_rate": 5.5,
@@ -27652,6 +30604,47 @@
     {
       "view_date": "2024-07-10",
       "macro_month": "2024-07",
+      "yield_curve": {
+        "as_of_date": "2024-07-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.46
+          },
+          {
+            "maturity": "1Y",
+            "rate": 5.01
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.62
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.24
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.24
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.28
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.58
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.47
+          }
+        ],
+        "spread_10_2": -0.34,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2024-07-10",
         "us_rate": 5.5,
@@ -28036,6 +31029,47 @@
     {
       "view_date": "2024-08-10",
       "macro_month": "2024-08",
+      "yield_curve": {
+        "as_of_date": "2024-08-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.33
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.5
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.05
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.8
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.85
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.94
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.33
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.23
+          }
+        ],
+        "spread_10_2": -0.11,
+        "status": "장단기 역전",
+        "color": "#DC2626",
+        "bg": "#FEF2F2"
+      },
       "rates_fx": {
         "as_of_date": "2024-08-10",
         "us_rate": 5.5,
@@ -28420,6 +31454,47 @@
     {
       "view_date": "2024-09-10",
       "macro_month": "2024-09",
+      "yield_curve": {
+        "as_of_date": "2024-09-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 5.06
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.07
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.59
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.43
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.53
+          },
+          {
+            "maturity": "10Y",
+            "rate": 3.65
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.04
+          },
+          {
+            "maturity": "30Y",
+            "rate": 3.97
+          }
+        ],
+        "spread_10_2": 0.06,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2024-09-10",
         "us_rate": 5.5,
@@ -28804,6 +31879,47 @@
     {
       "view_date": "2024-10-10",
       "macro_month": "2024-10",
+      "yield_curve": {
+        "as_of_date": "2024-10-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.75
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.22
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.98
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.91
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.99
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.09
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.44
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.38
+          }
+        ],
+        "spread_10_2": 0.11,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2024-10-10",
         "us_rate": 5.0,
@@ -29188,6 +32304,47 @@
     {
       "view_date": "2024-11-10",
       "macro_month": "2024-11",
+      "yield_curve": {
+        "as_of_date": "2024-11-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.63
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.32
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.26
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.2
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.25
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.3
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.58
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.47
+          }
+        ],
+        "spread_10_2": 0.04,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2024-11-10",
         "us_rate": 4.75,
@@ -29572,6 +32729,47 @@
     {
       "view_date": "2024-12-10",
       "macro_month": "2024-12",
+      "yield_curve": {
+        "as_of_date": "2024-12-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.41
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.22
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.15
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.09
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.15
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.22
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.49
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.41
+          }
+        ],
+        "spread_10_2": 0.07,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2024-12-10",
         "us_rate": 4.75,
@@ -29956,6 +33154,47 @@
     {
       "view_date": "2025-01-10",
       "macro_month": "2025-01",
+      "yield_curve": {
+        "as_of_date": "2025-01-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.36
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.25
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.4
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.59
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.7
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.77
+          },
+          {
+            "maturity": "20Y",
+            "rate": 5.04
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.96
+          }
+        ],
+        "spread_10_2": 0.37,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2025-01-10",
         "us_rate": 4.5,
@@ -30340,6 +33579,47 @@
     {
       "view_date": "2025-02-10",
       "macro_month": "2025-02",
+      "yield_curve": {
+        "as_of_date": "2025-02-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.35
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.24
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.28
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.34
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.42
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.51
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.76
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.71
+          }
+        ],
+        "spread_10_2": 0.23,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2025-02-10",
         "us_rate": 4.5,
@@ -30724,6 +34004,47 @@
     {
       "view_date": "2025-03-10",
       "macro_month": "2025-03",
+      "yield_curve": {
+        "as_of_date": "2025-03-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.33
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.98
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.89
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.98
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.1
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.22
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.58
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.54
+          }
+        ],
+        "spread_10_2": 0.33,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2025-03-10",
         "us_rate": 4.5,
@@ -31108,6 +34429,47 @@
     {
       "view_date": "2025-04-10",
       "macro_month": "2025-04",
+      "yield_curve": {
+        "as_of_date": "2025-04-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.34
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.97
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.84
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.04
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.21
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.4
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.9
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.86
+          }
+        ],
+        "spread_10_2": 0.56,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2025-04-10",
         "us_rate": 4.5,
@@ -31492,6 +34854,47 @@
     {
       "view_date": "2025-05-10",
       "macro_month": "2025-05",
+      "yield_curve": {
+        "as_of_date": "2025-05-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.34
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.05
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.88
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.0
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.18
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.37
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.86
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.83
+          }
+        ],
+        "spread_10_2": 0.49,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2025-05-10",
         "us_rate": 4.5,
@@ -31876,6 +35279,47 @@
     {
       "view_date": "2025-06-10",
       "macro_month": "2025-06",
+      "yield_curve": {
+        "as_of_date": "2025-06-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.45
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.12
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.01
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.08
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.27
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.47
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.96
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.93
+          }
+        ],
+        "spread_10_2": 0.46,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2025-06-10",
         "us_rate": 4.5,
@@ -32045,7 +35489,7 @@
           "phase": "회복기",
           "is_benchmark": false,
           "current_price": 39.71,
-          "mom_pct": 0.15
+          "mom_pct": 0.16
         },
         {
           "ticker": "XLC",
@@ -32260,6 +35704,47 @@
     {
       "view_date": "2025-07-10",
       "macro_month": "2025-07",
+      "yield_curve": {
+        "as_of_date": "2025-07-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.42
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.07
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.86
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.93
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.12
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.35
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.87
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.86
+          }
+        ],
+        "spread_10_2": 0.49,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2025-07-10",
         "us_rate": 4.5,
@@ -32644,6 +36129,47 @@
     {
       "view_date": "2025-08-10",
       "macro_month": "2025-08",
+      "yield_curve": {
+        "as_of_date": "2025-08-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.32
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.93
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.76
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.84
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.03
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.27
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.84
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.85
+          }
+        ],
+        "spread_10_2": 0.51,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2025-08-10",
         "us_rate": 4.5,
@@ -33028,6 +36554,47 @@
     {
       "view_date": "2025-09-10",
       "macro_month": "2025-09",
+      "yield_curve": {
+        "as_of_date": "2025-09-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.09
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.66
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.54
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.59
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.78
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.04
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.65
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.69
+          }
+        ],
+        "spread_10_2": 0.5,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2025-09-10",
         "us_rate": 4.5,
@@ -33412,6 +36979,47 @@
     {
       "view_date": "2025-10-10",
       "macro_month": "2025-10",
+      "yield_curve": {
+        "as_of_date": "2025-10-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.02
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.6
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.52
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.65
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.83
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.05
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.6
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.63
+          }
+        ],
+        "spread_10_2": 0.53,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2025-10-10",
         "us_rate": 4.25,
@@ -33796,6 +37404,47 @@
     {
       "view_date": "2025-11-10",
       "macro_month": "2025-11",
+      "yield_curve": {
+        "as_of_date": "2025-11-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.95
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.66
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.58
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.72
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.9
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.13
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.69
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.71
+          }
+        ],
+        "spread_10_2": 0.55,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2025-11-10",
         "us_rate": 4.0,
@@ -34180,6 +37829,47 @@
     {
       "view_date": "2025-12-10",
       "macro_month": "2025-12",
+      "yield_curve": {
+        "as_of_date": "2025-12-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.69
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.58
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.54
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.72
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.92
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.13
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.74
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.78
+          }
+        ],
+        "spread_10_2": 0.59,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2025-12-10",
         "us_rate": 4.0,
@@ -34564,6 +38254,47 @@
     {
       "view_date": "2026-01-10",
       "macro_month": "2026-01",
+      "yield_curve": {
+        "as_of_date": "2026-01-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.62
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.52
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.54
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.75
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.95
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.18
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.76
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.82
+          }
+        ],
+        "spread_10_2": 0.64,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2026-01-10",
         "us_rate": 3.75,
@@ -34948,6 +38679,47 @@
     {
       "view_date": "2026-02-10",
       "macro_month": "2026-02",
+      "yield_curve": {
+        "as_of_date": "2026-02-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.69
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.4
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.45
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.7
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.92
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.16
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.73
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.78
+          }
+        ],
+        "spread_10_2": 0.71,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2026-02-10",
         "us_rate": 3.75,
@@ -35332,6 +39104,47 @@
     {
       "view_date": "2026-03-10",
       "macro_month": "2026-03",
+      "yield_curve": {
+        "as_of_date": "2026-03-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.71
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.56
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.57
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.73
+          },
+          {
+            "maturity": "7Y",
+            "rate": 3.93
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.15
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.74
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.78
+          }
+        ],
+        "spread_10_2": 0.58,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2026-03-10",
         "us_rate": 3.75,
@@ -35716,6 +39529,47 @@
     {
       "view_date": "2026-04-10",
       "macro_month": "2026-04",
+      "yield_curve": {
+        "as_of_date": "2026-04-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.69
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.7
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.81
+          },
+          {
+            "maturity": "5Y",
+            "rate": 3.94
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.12
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.31
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.89
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.91
+          }
+        ],
+        "spread_10_2": 0.5,
+        "status": "정상 우상향",
+        "color": "#059669",
+        "bg": "#ECFDF5"
+      },
       "rates_fx": {
         "as_of_date": "2026-04-10",
         "us_rate": 3.75,
@@ -36100,6 +39954,47 @@
     {
       "view_date": "2026-05-10",
       "macro_month": "2026-05",
+      "yield_curve": {
+        "as_of_date": "2026-05-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.69
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.75
+          },
+          {
+            "maturity": "2Y",
+            "rate": 3.9
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.02
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.19
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.38
+          },
+          {
+            "maturity": "20Y",
+            "rate": 4.93
+          },
+          {
+            "maturity": "30Y",
+            "rate": 4.95
+          }
+        ],
+        "spread_10_2": 0.48,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2026-05-10",
         "us_rate": 3.75,
@@ -36484,6 +40379,47 @@
     {
       "view_date": "2026-06-10",
       "macro_month": "2026-06",
+      "yield_curve": {
+        "as_of_date": "2026-06-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.79
+          },
+          {
+            "maturity": "1Y",
+            "rate": 3.9
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.13
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.27
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.4
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.55
+          },
+          {
+            "maturity": "20Y",
+            "rate": 5.04
+          },
+          {
+            "maturity": "30Y",
+            "rate": 5.03
+          }
+        ],
+        "spread_10_2": 0.42,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2026-06-10",
         "us_rate": 3.75,
@@ -36868,6 +40804,47 @@
     {
       "view_date": "2026-07-10",
       "macro_month": "2026-07",
+      "yield_curve": {
+        "as_of_date": "2026-07-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.85
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.06
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.21
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.3
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.42
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.56
+          },
+          {
+            "maturity": "20Y",
+            "rate": 5.08
+          },
+          {
+            "maturity": "30Y",
+            "rate": 5.06
+          }
+        ],
+        "spread_10_2": 0.35,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2026-07-10",
         "us_rate": 3.75,
@@ -37252,6 +41229,47 @@
     {
       "view_date": "2026-08-10",
       "macro_month": "2026-08",
+      "yield_curve": {
+        "as_of_date": "2026-08-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 3.89
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.04
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.25
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.41
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.56
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.72
+          },
+          {
+            "maturity": "20Y",
+            "rate": 5.25
+          },
+          {
+            "maturity": "30Y",
+            "rate": 5.25
+          }
+        ],
+        "spread_10_2": 0.47,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2026-08-10",
         "us_rate": 3.75,
@@ -37636,6 +41654,47 @@
     {
       "view_date": "2026-09-10",
       "macro_month": "2026-09",
+      "yield_curve": {
+        "as_of_date": "2026-09-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.0
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.28
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.56
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.75
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.84
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.95
+          },
+          {
+            "maturity": "20Y",
+            "rate": 5.39
+          },
+          {
+            "maturity": "30Y",
+            "rate": 5.37
+          }
+        ],
+        "spread_10_2": 0.39,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2026-09-10",
         "us_rate": 3.75,
@@ -38020,6 +42079,47 @@
     {
       "view_date": "2026-10-10",
       "macro_month": "2026-10",
+      "yield_curve": {
+        "as_of_date": "2026-10-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.25
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.47
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.8
+          },
+          {
+            "maturity": "5Y",
+            "rate": 5.02
+          },
+          {
+            "maturity": "7Y",
+            "rate": 5.13
+          },
+          {
+            "maturity": "10Y",
+            "rate": 5.24
+          },
+          {
+            "maturity": "20Y",
+            "rate": 5.65
+          },
+          {
+            "maturity": "30Y",
+            "rate": 5.6
+          }
+        ],
+        "spread_10_2": 0.44,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2026-10-10",
         "us_rate": 4.0,
@@ -38404,6 +42504,47 @@
     {
       "view_date": "2026-11-10",
       "macro_month": "2026-11",
+      "yield_curve": {
+        "as_of_date": "2026-11-10",
+        "points": [
+          {
+            "maturity": "3M",
+            "rate": 4.3
+          },
+          {
+            "maturity": "1Y",
+            "rate": 4.56
+          },
+          {
+            "maturity": "2Y",
+            "rate": 4.73
+          },
+          {
+            "maturity": "5Y",
+            "rate": 4.81
+          },
+          {
+            "maturity": "7Y",
+            "rate": 4.89
+          },
+          {
+            "maturity": "10Y",
+            "rate": 4.98
+          },
+          {
+            "maturity": "20Y",
+            "rate": 5.39
+          },
+          {
+            "maturity": "30Y",
+            "rate": 5.35
+          }
+        ],
+        "spread_10_2": 0.25,
+        "status": "커브 평탄화",
+        "color": "#D97706",
+        "bg": "#FFFBEB"
+      },
       "rates_fx": {
         "as_of_date": "2026-11-10",
         "us_rate": 4.0,
@@ -38498,24 +42639,24 @@
           "name": "커뮤니케이션",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 107.32,
-          "mom_pct": 7.42
+          "current_price": 107.07,
+          "mom_pct": 7.18
         },
         {
           "ticker": "XLY",
           "name": "임의소비재",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 119.76,
-          "mom_pct": 3.8
+          "current_price": 119.69,
+          "mom_pct": 3.74
         },
         {
           "ticker": "XLP",
           "name": "필수소비재",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 92.54,
-          "mom_pct": 3.49
+          "current_price": 92.68,
+          "mom_pct": 3.65
         }
       ],
       "etfs": [
@@ -38524,24 +42665,24 @@
           "name": "S&P 500 지수",
           "phase": "시장 벤치마크",
           "is_benchmark": true,
-          "current_price": 726.72,
-          "mom_pct": -3.84
+          "current_price": 716.7,
+          "mom_pct": -5.16
         },
         {
           "ticker": "XLK",
           "name": "기술",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 158.95,
-          "mom_pct": -11.45
+          "current_price": 158.73,
+          "mom_pct": -11.58
         },
         {
           "ticker": "XLI",
           "name": "산업재",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 165.35,
-          "mom_pct": -1.22
+          "current_price": 165.06,
+          "mom_pct": -1.4
         },
         {
           "ticker": "XLB",
@@ -38549,23 +42690,23 @@
           "phase": "상승기",
           "is_benchmark": false,
           "current_price": 52.04,
-          "mom_pct": -1.33
+          "mom_pct": -1.32
         },
         {
           "ticker": "XLY",
           "name": "임의소비재",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 119.76,
-          "mom_pct": 3.8
+          "current_price": 119.69,
+          "mom_pct": 3.74
         },
         {
           "ticker": "XLF",
           "name": "금융",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 57.24,
-          "mom_pct": 1.28
+          "current_price": 56.51,
+          "mom_pct": 0.0
         },
         {
           "ticker": "XLRE",
@@ -38580,40 +42721,40 @@
           "name": "커뮤니케이션",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 107.32,
-          "mom_pct": 7.42
+          "current_price": 107.07,
+          "mom_pct": 7.18
         },
         {
           "ticker": "XLE",
           "name": "에너지",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 61.85,
-          "mom_pct": -11.67
+          "current_price": 61.65,
+          "mom_pct": -11.96
         },
         {
           "ticker": "XLP",
           "name": "필수소비재",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 92.54,
-          "mom_pct": 3.49
+          "current_price": 92.68,
+          "mom_pct": 3.65
         },
         {
           "ticker": "XLV",
           "name": "헬스케어",
           "phase": "수축기",
           "is_benchmark": false,
-          "current_price": 184.07,
-          "mom_pct": -0.44
+          "current_price": 183.68,
+          "mom_pct": -0.64
         },
         {
           "ticker": "XLU",
           "name": "유틸리티",
           "phase": "수축기",
           "is_benchmark": false,
-          "current_price": 43.72,
-          "mom_pct": 0.67
+          "current_price": 43.74,
+          "mom_pct": 0.7
         }
       ],
       "top3_commodities": [
@@ -38622,24 +42763,24 @@
           "name": "농산물 (곡물·소프트)",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 26.8,
-          "mom_pct": -0.35
+          "current_price": 26.73,
+          "mom_pct": -0.6
         },
         {
           "ticker": "DBP",
           "name": "귀금속 (금·은)",
           "phase": "수축기·하강기",
           "is_benchmark": false,
-          "current_price": 79.29,
-          "mom_pct": -8.31
+          "current_price": 79.49,
+          "mom_pct": -8.08
         },
         {
           "ticker": "DBB",
           "name": "산업용 금속 (구리·알루미늄)",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 22.49,
-          "mom_pct": -9.44
+          "current_price": 22.43,
+          "mom_pct": -9.65
         }
       ],
       "commodities": [
@@ -38648,48 +42789,48 @@
           "name": "종합 원자재",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 29.53,
-          "mom_pct": -12.12
+          "current_price": 29.5,
+          "mom_pct": -12.24
         },
         {
           "ticker": "DBE",
           "name": "에너지 (원유·가스)",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 33.94,
-          "mom_pct": -16.85
+          "current_price": 33.84,
+          "mom_pct": -17.08
         },
         {
           "ticker": "DBO",
           "name": "WTI 원유",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 22.32,
-          "mom_pct": -17.58
+          "current_price": 22.25,
+          "mom_pct": -17.85
         },
         {
           "ticker": "DBB",
           "name": "산업용 금속 (구리·알루미늄)",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 22.49,
-          "mom_pct": -9.44
+          "current_price": 22.43,
+          "mom_pct": -9.65
         },
         {
           "ticker": "DBP",
           "name": "귀금속 (금·은)",
           "phase": "수축기·하강기",
           "is_benchmark": false,
-          "current_price": 79.29,
-          "mom_pct": -8.31
+          "current_price": 79.49,
+          "mom_pct": -8.08
         },
         {
           "ticker": "DBA",
           "name": "농산물 (곡물·소프트)",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 26.8,
-          "mom_pct": -0.35
+          "current_price": 26.73,
+          "mom_pct": -0.6
         }
       ],
       "top3_commodity_details": [
@@ -38698,24 +42839,24 @@
           "name": "천연가스 (AUM 1위)",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 9.84,
-          "mom_pct": 8.41
+          "current_price": 9.83,
+          "mom_pct": 8.21
         },
         {
           "ticker": "DBA",
           "name": "농산물 종합 (AUM 1위)",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 26.8,
-          "mom_pct": -0.35
+          "current_price": 26.73,
+          "mom_pct": -0.6
         },
         {
           "ticker": "GLD",
           "name": "금 현물 (AUM 1위)",
           "phase": "수축기·하강기",
           "is_benchmark": false,
-          "current_price": 332.57,
-          "mom_pct": -6.52
+          "current_price": 333.17,
+          "mom_pct": -6.36
         }
       ],
       "commodity_details": [
@@ -38724,40 +42865,40 @@
           "name": "종합 원자재 (AUM 1위)",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 17.59,
-          "mom_pct": -12.11
+          "current_price": 17.57,
+          "mom_pct": -12.25
         },
         {
           "ticker": "USO",
           "name": "WTI 원유 (AUM 1위)",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 137.9,
-          "mom_pct": -18.32
+          "current_price": 137.6,
+          "mom_pct": -18.5
         },
         {
           "ticker": "UNG",
           "name": "천연가스 (AUM 1위)",
           "phase": "상승기",
           "is_benchmark": false,
-          "current_price": 9.84,
-          "mom_pct": 8.41
+          "current_price": 9.83,
+          "mom_pct": 8.21
         },
         {
           "ticker": "GLD",
           "name": "금 현물 (AUM 1위)",
           "phase": "수축기·하강기",
           "is_benchmark": false,
-          "current_price": 332.57,
-          "mom_pct": -6.52
+          "current_price": 333.17,
+          "mom_pct": -6.36
         },
         {
           "ticker": "SLV",
           "name": "은 현물 (AUM 1위)",
           "phase": "하강기·수축기",
           "is_benchmark": false,
-          "current_price": 39.22,
-          "mom_pct": -12.06
+          "current_price": 39.06,
+          "mom_pct": -12.41
         },
         {
           "ticker": "CPER",
@@ -38765,23 +42906,23 @@
           "phase": "회복기",
           "is_benchmark": false,
           "current_price": 33.17,
-          "mom_pct": -14.91
+          "mom_pct": -14.93
         },
         {
           "ticker": "DBB",
           "name": "비철금속 종합 (AUM 1위)",
           "phase": "회복기",
           "is_benchmark": false,
-          "current_price": 22.49,
-          "mom_pct": -9.44
+          "current_price": 22.43,
+          "mom_pct": -9.65
         },
         {
           "ticker": "DBA",
           "name": "농산물 종합 (AUM 1위)",
           "phase": "하강기",
           "is_benchmark": false,
-          "current_price": 26.8,
-          "mom_pct": -0.35
+          "current_price": 26.73,
+          "mom_pct": -0.6
         }
       ]
     }
