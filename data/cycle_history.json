@@ -1,0 +1,192 @@
+{
+  "updated_at": "2026-11-27 14:48:34 UTC",
+  "current": {
+    "date": "2026-10",
+    "level": 100.52,
+    "momentum": 0.258,
+    "phase": "Expansion",
+    "phase_kr": "확장기 (호황)",
+    "description": "경기가 장기 추세를 웃돌며 상승 모멘텀이 지속되는 국면입니다.",
+    "recommended_sectors": [
+      "기술(XLK)",
+      "산업재(XLI)",
+      "임의소비재(XLY)"
+    ]
+  },
+  "indicators": {
+    "INDPRO": 102.24,
+    "PAYEMS": 159293.0,
+    "UMCSENT": 48.0,
+    "T10Y2Y": 0.39
+  },
+  "history": [
+    {
+      "date": "2024-11",
+      "level": 99.66,
+      "momentum": -0.176,
+      "phase": "Recession",
+      "phase_kr": "침체기 (수축)"
+    },
+    {
+      "date": "2024-12",
+      "level": 100.09,
+      "momentum": 0.435,
+      "phase": "Expansion",
+      "phase_kr": "확장기 (호황)"
+    },
+    {
+      "date": "2025-01",
+      "level": 100.45,
+      "momentum": 0.361,
+      "phase": "Expansion",
+      "phase_kr": "확장기 (호황)"
+    },
+    {
+      "date": "2025-02",
+      "level": 99.96,
+      "momentum": -0.491,
+      "phase": "Recession",
+      "phase_kr": "침체기 (수축)"
+    },
+    {
+      "date": "2025-03",
+      "level": 99.5,
+      "momentum": -0.458,
+      "phase": "Recession",
+      "phase_kr": "침체기 (수축)"
+    },
+    {
+      "date": "2025-04",
+      "level": 99.69,
+      "momentum": 0.187,
+      "phase": "Recovery",
+      "phase_kr": "회복기 (반등)"
+    },
+    {
+      "date": "2025-05",
+      "level": 99.43,
+      "momentum": -0.264,
+      "phase": "Recession",
+      "phase_kr": "침체기 (수축)"
+    },
+    {
+      "date": "2025-06",
+      "level": 99.84,
+      "momentum": 0.416,
+      "phase": "Recovery",
+      "phase_kr": "회복기 (반등)"
+    },
+    {
+      "date": "2025-07",
+      "level": 100.58,
+      "momentum": 0.738,
+      "phase": "Expansion",
+      "phase_kr": "확장기 (호황)"
+    },
+    {
+      "date": "2025-08",
+      "level": 100.02,
+      "momentum": -0.56,
+      "phase": "Slowdown",
+      "phase_kr": "둔화기 (후퇴)"
+    },
+    {
+      "date": "2025-09",
+      "level": 100.15,
+      "momentum": 0.129,
+      "phase": "Expansion",
+      "phase_kr": "확장기 (호황)"
+    },
+    {
+      "date": "2025-10",
+      "level": 99.93,
+      "momentum": -0.223,
+      "phase": "Recession",
+      "phase_kr": "침체기 (수축)"
+    },
+    {
+      "date": "2025-11",
+      "level": 99.69,
+      "momentum": -0.237,
+      "phase": "Recession",
+      "phase_kr": "침체기 (수축)"
+    },
+    {
+      "date": "2025-12",
+      "level": 99.38,
+      "momentum": -0.315,
+      "phase": "Recession",
+      "phase_kr": "침체기 (수축)"
+    },
+    {
+      "date": "2026-01",
+      "level": 99.43,
+      "momentum": 0.055,
+      "phase": "Recovery",
+      "phase_kr": "회복기 (반등)"
+    },
+    {
+      "date": "2026-02",
+      "level": 99.55,
+      "momentum": 0.118,
+      "phase": "Recovery",
+      "phase_kr": "회복기 (반등)"
+    },
+    {
+      "date": "2026-03",
+      "level": 99.69,
+      "momentum": 0.145,
+      "phase": "Recovery",
+      "phase_kr": "회복기 (반등)"
+    },
+    {
+      "date": "2026-04",
+      "level": 100.06,
+      "momentum": 0.361,
+      "phase": "Expansion",
+      "phase_kr": "확장기 (호황)"
+    },
+    {
+      "date": "2026-05",
+      "level": 100.03,
+      "momentum": -0.026,
+      "phase": "Slowdown",
+      "phase_kr": "둔화기 (후퇴)"
+    },
+    {
+      "date": "2026-06",
+      "level": 99.68,
+      "momentum": -0.349,
+      "phase": "Recession",
+      "phase_kr": "침체기 (수축)"
+    },
+    {
+      "date": "2026-07",
+      "level": 99.84,
+      "momentum": 0.155,
+      "phase": "Recovery",
+      "phase_kr": "회복기 (반등)"
+    },
+    {
+      "date": "2026-08",
+      "level": 100.17,
+      "momentum": 0.33,
+      "phase": "Expansion",
+      "phase_kr": "확장기 (호황)"
+    },
+    {
+      "date": "2026-09",
+      "level": 100.26,
+      "momentum": 0.096,
+      "phase": "Expansion",
+      "phase_kr": "확장기 (호황)"
+    },
+    {
+      "date": "2026-10",
+      "level": 100.52,
+      "momentum": 0.258,
+      "phase": "Expansion",
+      "phase_kr": "확장기 (호황)"
+    }
+  ]
+}
