@@ -3,20 +3,38 @@ import json
 from datetime import datetime
 import requests
 import pandas as pd
+import yfinance as yf
 
 FRED_API_KEY = os.environ.get("FRED_API_KEY", "").strip()
 
-# 미국 경기순환 핵심 지표 (FRED 시리즈 ID)
-# INDPRO: 산업생산지수(동행), PAYEMS: 비농업고용(동행), UMCSENT: 미시간대 소비자심리지수(선행), T10Y2Y: 장단기금리차(선행)
-SERIES_IDS = {
-    "INDPRO": "INDPRO",
-    "PAYEMS": "PAYEMS",
-    "UMCSENT": "UMCSENT",
-    "T10Y2Y": "T10Y2Y",
-}
+# 10대 거시지표 (FRED 시리즈 ID 및 한글명)
+MACRO_INDICATORS = [
+    {"id": "INDPRO", "name": "산업생산"},
+    {"id": "PAYEMS", "name": "비농업고용"},
+    {"id": "UNRATE", "name": "실업률(역)"},
+    {"id": "RSAFS", "name": "소매판매"},
+    {"id": "UMCSENT", "name": "소비자심리"},
+    {"id": "HOUST", "name": "주택착공"},
+    {"id": "PERMIT", "name": "건축허가"},
+    {"id": "DGORDER", "name": "내구재주문"},
+    {"id": "T10Y2Y", "name": "장단기금리차"},
+    {"id": "CPIAUCSL", "name": "소비자물가"},
+]
+
+# SPDR (XL) 주요 섹터 ETF 목록
+SECTOR_ETFS = [
+    {"ticker": "XLK", "name": "기술", "phase": "상승기"},
+    {"ticker": "XLI", "name": "산업재", "phase": "상승기"},
+    {"ticker": "XLY", "name": "임의소비재", "phase": "회복기"},
+    {"ticker": "XLF", "name": "금융", "phase": "회복기"},
+    {"ticker": "XLE", "name": "에너지", "phase": "하강기"},
+    {"ticker": "XLP", "name": "필수소비재", "phase": "하강기"},
+    {"ticker": "XLV", "name": "헬스케어", "phase": "수축기"},
+    {"ticker": "XLU", "name": "유틸리티", "phase": "수축기"},
+]
 
 
-def fetch_fred_series(series_id: str, limit: int = 36) -> pd.Series:
+def fetch_fred_series(series_id: str, limit: int = 48) -> pd.Series:
     if not FRED_API_KEY:
         raise ValueError("FRED_API_KEY 환경 변수가 설정되지 않았습니다.")
     url = "https://api.stlouisfed.org/fred/series/observations"
@@ -36,101 +54,100 @@ def fetch_fred_series(series_id: str, limit: int = 36) -> pd.Series:
         val = item.get("value", ".")
         if val != ".":
             records[item["date"][:7]] = float(val)
-    s = pd.Series(records).sort_index()
-    return s
+    return pd.Series(records).sort_index()
 
 
-def determine_phase(level: float, momentum: float) -> dict:
-    if level >= 100 and momentum >= 0:
-        return {
-            "phase": "Expansion",
-            "phase_kr": "확장기 (호황)",
-            "description": "경기가 장기 추세를 웃돌며 상승 모멘텀이 지속되는 국면입니다.",
-            "recommended_sectors": ["기술(XLK)", "산업재(XLI)", "임의소비재(XLY)"],
-        }
-    elif level >= 100 and momentum < 0:
-        return {
-            "phase": "Slowdown",
-            "phase_kr": "둔화기 (후퇴)",
-            "description": "경기 수준은 아직 높지만 상승 탄력이 둔화되며 정점을 지나는 국면입니다.",
-            "recommended_sectors": ["필수소비재(XLP)", "헬스케어(XLV)", "에너지(XLE)"],
-        }
-    elif level < 100 and momentum < 0:
-        return {
-            "phase": "Recession",
-            "phase_kr": "침체기 (수축)",
-            "description": "경기가 장기 추세를 밑돌며 하락세가 이어지는 방어적 국면입니다.",
-            "recommended_sectors": ["유틸리티(XLU)", "헬스케어(XLV)", "국채(TLT)"],
-        }
-    else:
-        return {
-            "phase": "Recovery",
-            "phase_kr": "회복기 (반등)",
-            "description": "경기가 저점을 통과해 장기 추세를 향해 반등하는 초기 국면입니다.",
-            "recommended_sectors": ["금융(XLF)", "부동산(XLRE)", "중소형주(IWM)"],
-        }
+def fetch_etf_data() -> list:
+    etf_results = []
+    for etf in SECTOR_ETFS:
+        ticker = etf["ticker"]
+        try:
+            hist = yf.Ticker(ticker).history(period="2mo")
+            if len(hist) >= 2:
+                curr_price = round(float(hist["Close"].iloc[-1]), 2)
+                prev_idx = max(0, len(hist) - 22)
+                prev_price = float(hist["Close"].iloc[prev_idx])
+                mom_pct = round(((curr_price - prev_price) / prev_price) * 100, 2)
+            else:
+                curr_price, mom_pct = None, None
+        except Exception:
+            curr_price, mom_pct = None, None
+
+        etf_results.append({
+            "ticker": ticker,
+            "name": etf["name"],
+            "phase": etf["phase"],
+            "current_price": curr_price,
+            "mom_pct": mom_pct,
+        })
+    return etf_results
 
 
 def main():
-    df = pd.DataFrame()
-    for name, sid in SERIES_IDS.items():
-        df[name] = fetch_fred_series(sid, limit=48)
+    raw_series = {}
+    last_actual_dates = {}
 
-    df = df.ffill().dropna()
+    for item in MACRO_INDICATORS:
+        sid = item["id"]
+        s = fetch_fred_series(sid, limit=48)
+        raw_series[sid] = s
+        last_actual_dates[sid] = s.index[-1] if len(s) > 0 else ""
 
-    # 전년 동월 대비 변화율(YoY) 및 표준화(Z-score -> 100 기준 CLI 지수 변환)
-    yoy = pd.DataFrame()
-    yoy["INDPRO"] = df["INDPRO"].pct_change(12) * 100
-    yoy["PAYEMS"] = df["PAYEMS"].pct_change(12) * 100
-    yoy["UMCSENT"] = df["UMCSENT"].pct_change(12) * 100
-    yoy["T10Y2Y"] = df["T10Y2Y"]
-    yoy = yoy.dropna()
+    df = pd.DataFrame(raw_series).sort_index()
+    # 최신 월 미발표 지표는 직전 값으로 보정(Nowcast 추정치 처리)
+    df_filled = df.ffill().dropna()
 
-    z_scores = (yoy - yoy.mean()) / yoy.std(ddof=0)
-    composite_z = z_scores.mean(axis=1)
+    # 전년 동월 대비 변화율(YoY) 또는 수준 표준화(Z-score) 계산
+    norm_df = pd.DataFrame(index=df_filled.index)
+    for item in MACRO_INDICATORS:
+        sid = item["id"]
+        if sid in ["T10Y2Y", "UNRATE"]:
+            val = -df_filled[sid] if sid == "UNRATE" else df_filled[sid]
+        else:
+            val = df_filled[sid].pct_change(12) * 100
+        norm_df[sid] = val
 
-    # 100 기준 진폭(Amplitude) 및 전월 대비 모멘텀(Momentum) 계산
-    cli_level = 100 + (composite_z * 1.5)
-    cli_momentum = cli_level.diff().fillna(0)
+    norm_df = norm_df.dropna()
+    z_level = (norm_df - norm_df.mean()) / norm_df.std(ddof=0)
+    z_momentum = z_level.diff().fillna(0)
 
-    history = []
-    for date_str in cli_level.index[-24:]:
-        lvl = round(float(cli_level.loc[date_str]), 2)
-        mom = round(float(cli_momentum.loc[date_str]), 3)
-        phase_info = determine_phase(lvl, mom)
-        history.append({
-            "date": date_str,
-            "level": lvl,
-            "momentum": mom,
-            "phase": phase_info["phase"],
-            "phase_kr": phase_info["phase_kr"],
+    etf_snapshot = fetch_etf_data()
+    recent_months = z_level.index[-12:]
+    timeline = []
+
+    for m in recent_months:
+        clock_items = []
+        for item in MACRO_INDICATORS:
+            sid = item["id"]
+            # App.js 좌표계: x = 전월대비 모멘텀(변화율), y = 장기추세 대비 수준(진폭)
+            x_val = round(float(z_momentum.loc[m, sid]), 3)
+            y_val = round(float(z_level.loc[m, sid]), 3)
+            is_estimated = m > last_actual_dates.get(sid, "")
+            clock_items.append({
+                "id": sid,
+                "name": item["name"],
+                "x": x_val,
+                "y": y_val,
+                "status": "추정치" if is_estimated else "확정치",
+            })
+
+        timeline.append({
+            "view_date": f"{m}-10",
+            "macro_month": m,
+            "clock": clock_items,
+            "etfs": etf_snapshot,
         })
-
-    latest = history[-1]
-    latest_phase = determine_phase(latest["level"], latest["momentum"])
 
     output = {
         "updated_at": datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC"),
-        "current": {
-            "date": latest["date"],
-            "level": latest["level"],
-            "momentum": latest["momentum"],
-            **latest_phase,
-        },
-        "indicators": {
-            "INDPRO": round(float(df["INDPRO"].iloc[-1]), 2),
-            "PAYEMS": round(float(df["PAYEMS"].iloc[-1]), 2),
-            "UMCSENT": round(float(df["UMCSENT"].iloc[-1]), 2),
-            "T10Y2Y": round(float(df["T10Y2Y"].iloc[-1]), 2),
-        },
-        "history": history,
+        "timeline": timeline,
     }
 
     os.makedirs("data", exist_ok=True)
     with open("data/cycle_history.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Successfully generated data/cycle_history.json (Latest: {latest['date']})")
+    print(f"Successfully generated timeline with {len(timeline)} months.")
 
 
 if __name__ == "__main__":
