@@ -32,8 +32,11 @@ jobs:
           python update_cycle.py
 
       - name: 수집된 JSON 파일 저장 및 업로드
-        run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
-          git add data/cycle_history.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update US business cycle data" && git push)
+     run: |
+       mkdir -p data
+       [ -f cycle_history.json ] && mv cycle_history.json data/cycle_history.json || true
+       git config --local user.email "action@github.com"
+       git config --local user.name "GitHub Action"
+       git add .
+       git diff --quiet && git diff --staged --quiet || (git commit -m "Update US business cycle data" && git push)
+
