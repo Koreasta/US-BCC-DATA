@@ -23,13 +23,13 @@ jobs:
 
       - name: 필수 라이브러리 설치
         run: |
-          pip install requests pandas yfinance
+          pip install -r requirements.txt
 
       - name: 미국 경기순환 데이터 수집 실행
         env:
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
         run: |
-          python scripts/update_cycle.py
+          python update_cycle.py
 
       - name: 수집된 JSON 파일 저장 및 업로드
         run: |
@@ -37,4 +37,3 @@ jobs:
           git config --local user.name "GitHub Action"
           git add data/cycle_history.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "Update US business cycle data" && git push)
-
