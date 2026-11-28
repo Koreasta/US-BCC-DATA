@@ -1,0 +1,44 @@
+name: Update Cycle History Monthly
+
+on:
+  schedule:
+    # KST(UTC+9) 기준 매월 10일 08:30 실행 (= UTC 9일 23:30)
+    - cron: '30 23 9 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests pandas yfinance
+
+      - name: Run update_cycle.py
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python update_cycle.py
+
+      - name: Commit and push updated data/cycle_history.json
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/cycle_history.json
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update cycle_history.json ($(date -u +'%Y-%m-%d'))"
+            git push
+          fi
