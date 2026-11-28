@@ -49,7 +49,19 @@ EQUITY_ETFS = [
     {"ticker": "XLU", "name": "유틸리티", "phase": "수축기", "is_benchmark": False},
 ]
 
-# 2. 원자재 ETF (기존 DB 시리즈 6종)
+# 2. 채권 ETF: iShares 미국 국채 시리즈 8종 전체
+BOND_ETFS = [
+    {"ticker": "SGOV", "name": "초단기 국채 (0~3개월)", "phase": "상승기·파킹"},
+    {"ticker": "SHV", "name": "단기국고채 (1년 이하)", "phase": "상승기·파킹"},
+    {"ticker": "SHY", "name": "단기 국채 (1~3년)", "phase": "하강기·수축기"},
+    {"ticker": "IEI", "name": "중기 국채 (3~7년)", "phase": "하강기·수축기"},
+    {"ticker": "IEF", "name": "중장기 국채 (7~10년)", "phase": "수축기"},
+    {"ticker": "TLH", "name": "장기 국채 (10~20년)", "phase": "수축기"},
+    {"ticker": "TLT", "name": "초장기 국채 (20년 이상)", "phase": "수축기"},
+    {"ticker": "GOVT", "name": "전 만기 통합 (1~30년)", "phase": "수축기·분산"},
+]
+
+# 3. 원자재 ETF (기존 DB 시리즈 6종)
 COMMODITY_ETFS = [
     {"ticker": "DBC", "name": "종합 원자재", "phase": "상승기"},
     {"ticker": "DBE", "name": "에너지 (원유·가스)", "phase": "상승기"},
@@ -59,7 +71,7 @@ COMMODITY_ETFS = [
     {"ticker": "DBA", "name": "농산물 (곡물·소프트)", "phase": "하강기"},
 ]
 
-# 3. 원자재-상세 ETF (분야별 규모 1위 정예 8종)
+# 4. 원자재-상세 ETF (분야별 규모 1위 정예 8종)
 COMMODITY_DETAIL_ETFS = [
     {"ticker": "PDBC", "name": "종합 원자재 (AUM 1위)", "phase": "상승기"},
     {"ticker": "USO", "name": "WTI 원유 (AUM 1위)", "phase": "상승기"},
@@ -98,7 +110,6 @@ def fetch_fred_series(series_id: str, limit: int = 130) -> pd.Series:
 
 
 def fetch_fred_daily_series(series_id: str, start_date: str = "2018-06-01") -> pd.Series:
-    """일별 FRED 시계열을 불러와 날짜(YYYY-MM-DD) 인덱스 Series로 반환"""
     if not FRED_API_KEY:
         raise ValueError("FRED_API_KEY 환경 변수가 설정되지 않았습니다.")
     url = "https://api.stlouisfed.org/fred/series/observations"
@@ -125,7 +136,6 @@ def fetch_fred_daily_series(series_id: str, start_date: str = "2018-06-01") -> p
 
 
 def fetch_krw_fallback_daily(start_date: str = "2018-06-01") -> pd.Series:
-    """FRED 최신일 이후 원/달러 환율 보완용 일별 데이터"""
     try:
         hist = yf.Ticker("KRW=X").history(start=start_date, interval="1d")
         hist = hist.dropna(subset=["Close"])
@@ -137,7 +147,6 @@ def fetch_krw_fallback_daily(start_date: str = "2018-06-01") -> pd.Series:
 
 
 def get_value_as_of_date(daily_series: pd.Series, target_date_str: str):
-    """target_date_str(매달 10일) 이하의 가장 최근 영업일 값을 반환"""
     if daily_series is None or len(daily_series) == 0:
         return None
     target_dt = pd.to_datetime(target_date_str)
@@ -194,10 +203,13 @@ def build_month_snapshot(etf_list: list, monthly_map: dict, target_month: str) -
     results = []
     for etf in etf_list:
         ticker = etf["ticker"]
-        info = monthly_map.get(ticker, {}).get(target_month)
-        if info is None and monthly_map.get(ticker):
-            last_k = sorted(monthly_map[ticker].keys())[-1]
-            info = monthly_map[ticker][last_k]
+        t_map = monthly_map.get(ticker, {})
+        info = t_map.get(target_month)
+        # 상장 이전 월(예: SGOV 2020-05 이전)은 미래 데이터를 끌어오지 않고 None 유지
+        if info is None and t_map:
+            sorted_keys = sorted(t_map.keys())
+            if target_month > sorted_keys[-1]:
+                info = t_map[sorted_keys[-1]]
         results.append({
             "ticker": ticker,
             "name": etf["name"],
@@ -219,13 +231,11 @@ def main():
         raw_series[sid] = s
         last_actual_dates[sid] = s.index[-1] if len(s) > 0 else ""
 
-    # 미국 국채 수익률 곡선 일별 시계열 수집 (3M ~ 30Y)
     treasury_daily_map = {}
     for mat in TREASURY_MATURITIES:
         tid = mat["id"]
         treasury_daily_map[tid] = fetch_fred_daily_series(tid, start_date="2018-06-01")
 
-    # 한·미 금리 및 원/달러 환율 데이터 수집
     us_rate_daily = fetch_fred_daily_series("DFEDTARU", start_date="2018-06-01")
     kr_rate_monthly = fetch_fred_series("IR3TIB01KRM156N", limit=130)
 
@@ -256,6 +266,7 @@ def main():
     z_momentum = z_level.diff().fillna(0)
 
     equity_monthly = fetch_monthly_etf_history(EQUITY_ETFS)
+    bond_monthly = fetch_monthly_etf_history(BOND_ETFS)
     commodity_monthly = fetch_monthly_etf_history(COMMODITY_ETFS)
     commodity_detail_monthly = fetch_monthly_etf_history(COMMODITY_DETAIL_ETFS)
 
@@ -286,7 +297,6 @@ def main():
         avg_y = round(sum(ys) / len(ys), 3)
         overall_phase = get_phase_label(avg_x, avg_y)
 
-        # 매월 10일 기준 미국 국채 수익률 곡선 스냅샷
         curve_points = []
         y2_val = None
         y10_val = None
@@ -311,7 +321,6 @@ def main():
         )
         curve_meta = get_curve_status(spread_10_2)
 
-        # 매월 10일 기준 미국·한국 금리 및 환율 스냅샷
         us_rate_val = get_value_as_of_date(us_rate_daily, view_date_10th)
         us_rate_round = round(us_rate_val, 2) if us_rate_val is not None else None
 
@@ -339,11 +348,15 @@ def main():
             prev_fx_val = fx_round
 
         month_equities = build_month_snapshot(EQUITY_ETFS, equity_monthly, m)
+        month_bonds = build_month_snapshot(BOND_ETFS, bond_monthly, m)
         month_commodities = build_month_snapshot(COMMODITY_ETFS, commodity_monthly, m)
         month_comm_details = build_month_snapshot(COMMODITY_DETAIL_ETFS, commodity_detail_monthly, m)
 
         sector_only = [e for e in month_equities if not e.get("is_benchmark") and e["mom_pct"] is not None]
         top3_equities = sorted(sector_only, key=lambda x: x["mom_pct"], reverse=True)[:3]
+
+        bond_valid = [b for b in month_bonds if b["mom_pct"] is not None]
+        top3_bonds = sorted(bond_valid, key=lambda x: x["mom_pct"], reverse=True)[:3]
 
         comm_valid = [c for c in month_commodities if c["mom_pct"] is not None]
         top3_commodities = sorted(comm_valid, key=lambda x: x["mom_pct"], reverse=True)[:3]
@@ -376,6 +389,8 @@ def main():
             "clock": clock_items,
             "top3_etfs": top3_equities,
             "etfs": month_equities,
+            "top3_bonds": top3_bonds,
+            "bonds": month_bonds,
             "top3_commodities": top3_commodities,
             "commodities": month_commodities,
             "top3_commodity_details": top3_comm_details,
@@ -391,7 +406,7 @@ def main():
     with open("data/cycle_history.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Successfully generated {len(timeline)} months with Yield Curve, Rates, and FX.")
+    print(f"Successfully generated {len(timeline)} months with Equities, iShares 8 Bonds, and Commodities.")
 
 
 if __name__ == "__main__":
