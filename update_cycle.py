@@ -1,6 +1,6 @@
 import os
 import json
-from datetime import datetime
+from datetime import datetime, timezone
 import requests
 import pandas as pd
 import yfinance as yf
@@ -101,7 +101,7 @@ COMMODITY_DETAIL_ETFS = [
 START_MONTH = "2018-07"
 
 
-def fetch_fred_series(series_id: str, limit: int = 130) -> pd.Series:
+def fetch_fred_series(series_id: str, limit: int = 150) -> pd.Series:
     if not FRED_API_KEY:
         raise ValueError("FRED_API_KEY 환경 변수가 설정되지 않았습니다.")
     url = "https://api.stlouisfed.org/fred/series/observations"
@@ -182,7 +182,7 @@ def get_curve_status(spread_10_2) -> dict:
         return {"status": "정상 우상향", "color": "#059669", "bg": "#ECFDF5"}
 
 
-def fetch_monthly_etf_history(etf_list: list) -> dict:
+def fetch_monthly_etf_history(etf_list: list, current_ym: str) -> dict:
     etf_monthly = {}
     for etf in etf_list:
         ticker = etf["ticker"]
@@ -197,6 +197,22 @@ def fetch_monthly_etf_history(etf_list: list) -> dict:
                 price = round(float(hist.loc[m, "Close"]), 2)
                 mom = round(float(pct.loc[m]), 2) if pd.notna(pct.loc[m]) else 0.0
                 month_map[m] = {"price": price, "mom_pct": mom}
+
+            # 당월(current_ym) 월봉이 아직 미형성된 경우 최근 일봉/종가로 보완
+            if current_ym not in month_map and len(month_map) > 0:
+                last_k = sorted(month_map.keys())[-1]
+                last_price = month_map[last_k]["price"]
+                try:
+                    d_hist = yf.Ticker(ticker).history(period="5d", interval="1d").dropna(subset=["Close"])
+                    if len(d_hist) > 0 and last_price and last_price > 0:
+                        latest_p = round(float(d_hist["Close"].iloc[-1]), 2)
+                        latest_mom = round(((latest_p - last_price) / last_price) * 100, 2)
+                        month_map[current_ym] = {"price": latest_p, "mom_pct": latest_mom}
+                    else:
+                        month_map[current_ym] = {"price": last_price, "mom_pct": 0.0}
+                except Exception:
+                    month_map[current_ym] = {"price": last_price, "mom_pct": 0.0}
+
             etf_monthly[ticker] = month_map
         except Exception:
             etf_monthly[ticker] = {}
@@ -204,7 +220,6 @@ def fetch_monthly_etf_history(etf_list: list) -> dict:
 
 
 def compute_auto_sector_mcap_ranking(sector_etfs: list, equity_monthly: dict, target_month: str) -> list:
-    """매월 수집된 시세/규모 데이터를 바탕으로 섹터별 시가총액 비중(%) 및 순위를 자동 계산"""
     raw_caps = {}
     for etf in sector_etfs:
         ticker = etf["ticker"]
@@ -281,13 +296,23 @@ def build_month_snapshot(etf_list: list, monthly_map: dict, target_month: str) -
     return results
 
 
+def build_month_range_inclusive(start_ym: str, end_ym: str) -> list:
+    if start_ym > end_ym:
+        return [end_ym]
+    months = pd.period_range(start=start_ym, end=end_ym, freq="M")
+    return [str(p) for p in months]
+
+
 def main():
+    now_utc = datetime.now(timezone.utc)
+    current_ym = now_utc.strftime("%Y-%m")
+
     raw_series = {}
     last_actual_dates = {}
 
     for item in MACRO_INDICATORS:
         sid = item["id"]
-        s = fetch_fred_series(sid, limit=130)
+        s = fetch_fred_series(sid, limit=150)
         raw_series[sid] = s
         last_actual_dates[sid] = s.index[-1] if len(s) > 0 else ""
 
@@ -297,7 +322,7 @@ def main():
         treasury_daily_map[tid] = fetch_fred_daily_series(tid, start_date="2018-06-01")
 
     us_rate_daily = fetch_fred_daily_series("DFEDTARU", start_date="2018-06-01")
-    kr_rate_monthly = fetch_fred_series("IR3TIB01KRM156N", limit=130)
+    kr_rate_monthly = fetch_fred_series("IR3TIB01KRM156N", limit=150)
 
     fx_daily_fred = fetch_fred_daily_series("DEXKOUS", start_date="2018-06-01")
     fx_daily_yf = fetch_krw_fallback_daily(start_date="2018-06-01")
@@ -310,29 +335,33 @@ def main():
         fx_daily = fx_daily_yf
 
     df = pd.DataFrame(raw_series).sort_index()
-    df_filled = df.ffill().dropna()
+    max_raw_ym = df.index[-1] if len(df) > 0 else current_ym
+    upper_ym = max(max_raw_ym, current_ym)
+    full_ym_index = build_month_range_inclusive(df.index[0] if len(df) > 0 else "2017-01", upper_ym)
 
-    norm_df = pd.DataFrame(index=df_filled.index)
+    df_reindexed = df.reindex(full_ym_index).ffill().dropna()
+
+    norm_df = pd.DataFrame(index=df_reindexed.index)
     for item in MACRO_INDICATORS:
         sid = item["id"]
         if sid in ["T10Y2Y", "UNRATE"]:
-            val = -df_filled[sid] if sid == "UNRATE" else df_filled[sid]
+            val = -df_reindexed[sid] if sid == "UNRATE" else df_reindexed[sid]
         else:
-            val = df_filled[sid].pct_change(12) * 100
+            val = df_reindexed[sid].pct_change(12) * 100
         norm_df[sid] = val
 
     norm_df = norm_df.dropna()
     z_level = (norm_df - norm_df.mean()) / norm_df.std(ddof=0)
     z_momentum = z_level.diff().fillna(0)
 
-    equity_monthly = fetch_monthly_etf_history(EQUITY_ETFS)
-    bond_monthly = fetch_monthly_etf_history(BOND_ETFS)
-    commodity_monthly = fetch_monthly_etf_history(COMMODITY_ETFS)
-    commodity_detail_monthly = fetch_monthly_etf_history(COMMODITY_DETAIL_ETFS)
+    equity_monthly = fetch_monthly_etf_history(EQUITY_ETFS, current_ym)
+    bond_monthly = fetch_monthly_etf_history(BOND_ETFS, current_ym)
+    commodity_monthly = fetch_monthly_etf_history(COMMODITY_ETFS, current_ym)
+    commodity_detail_monthly = fetch_monthly_etf_history(COMMODITY_DETAIL_ETFS, current_ym)
 
     xl_sector_etfs = [e for e in EQUITY_ETFS if not e.get("is_benchmark")]
 
-    target_months = [m for m in z_level.index if m >= START_MONTH]
+    target_months = [m for m in z_level.index if m >= START_MONTH and m <= current_ym]
     timeline = []
     prev_fx_val = None
 
@@ -462,7 +491,7 @@ def main():
         })
 
     output = {
-        "updated_at": datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S UTC"),
+        "updated_at": now_utc.strftime("%Y-%m-%d %H:%M:%S UTC"),
         "timeline": timeline,
     }
 
@@ -470,7 +499,7 @@ def main():
     with open("data/cycle_history.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Successfully generated {len(timeline)} months with auto-calculated sector market cap rankings.")
+    print(f"Successfully generated {len(timeline)} months up to {current_ym}.")
 
 
 if __name__ == "__main__":
