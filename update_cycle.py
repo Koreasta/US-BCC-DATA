@@ -49,6 +49,21 @@ EQUITY_ETFS = [
     {"ticker": "XLU", "name": "유틸리티", "phase": "수축기", "is_benchmark": False},
 ]
 
+# 섹터 규모 폴백용 기본값 (단위: 십억 달러, B)
+DEFAULT_SECTOR_MCAP_B = {
+    "XLK": 17500.0,
+    "XLF": 6950.0,
+    "XLV": 5520.0,
+    "XLY": 5470.0,
+    "XLC": 4940.0,
+    "XLI": 4260.0,
+    "XLP": 3150.0,
+    "XLE": 1790.0,
+    "XLU": 1100.0,
+    "XLRE": 1000.0,
+    "XLB": 890.0,
+}
+
 # 2. 채권 ETF: iShares 미국 국채 시리즈 8종 전체
 BOND_ETFS = [
     {"ticker": "SGOV", "name": "초단기 국채 (0~3개월)", "phase": "상승기·파킹"},
@@ -188,6 +203,52 @@ def fetch_monthly_etf_history(etf_list: list) -> dict:
     return etf_monthly
 
 
+def compute_auto_sector_mcap_ranking(sector_etfs: list, equity_monthly: dict, target_month: str) -> list:
+    """매월 수집된 시세/규모 데이터를 바탕으로 섹터별 시가총액 비중(%) 및 순위를 자동 계산"""
+    raw_caps = {}
+    for etf in sector_etfs:
+        ticker = etf["ticker"]
+        cap_val = None
+        try:
+            t_obj = yf.Ticker(ticker)
+            fast_cap = getattr(t_obj.fast_info, "market_cap", None)
+            if fast_cap and float(fast_cap) > 0:
+                cap_val = float(fast_cap) / 1e9
+            else:
+                info_dict = t_obj.info or {}
+                total_assets = info_dict.get("totalAssets") or info_dict.get("marketCap")
+                if total_assets and float(total_assets) > 0:
+                    cap_val = float(total_assets) / 1e9
+        except Exception:
+            cap_val = None
+
+        if cap_val is None or cap_val <= 0:
+            cap_val = DEFAULT_SECTOR_MCAP_B.get(ticker, 1000.0)
+
+        month_info = equity_monthly.get(ticker, {}).get(target_month)
+        if month_info and month_info.get("mom_pct") is not None:
+            mom_factor = 1.0 + (float(month_info["mom_pct"]) / 100.0)
+            if mom_factor > 0.1:
+                cap_val = cap_val * mom_factor
+
+        raw_caps[ticker] = round(cap_val, 2)
+
+    total_cap = sum(raw_caps.values()) or 1.0
+    sorted_tickers = sorted(raw_caps.keys(), key=lambda tk: raw_caps[tk], reverse=True)
+
+    ranking = []
+    for idx, tk in enumerate(sorted_tickers):
+        cap_b = raw_caps[tk]
+        share_pct = round((cap_b / total_cap) * 100, 1)
+        ranking.append({
+            "ticker": tk,
+            "mcap_rank": idx + 1,
+            "mcap_b": cap_b,
+            "share_pct": share_pct,
+        })
+    return ranking
+
+
 def get_phase_label(x: float, y: float) -> dict:
     if x >= 0 and y >= 0:
         return {"phase": "상승기", "color": "#DC2626", "bg": "#FEF2F2", "desc": "경기 확장 및 상승 탄력 지속"}
@@ -205,7 +266,6 @@ def build_month_snapshot(etf_list: list, monthly_map: dict, target_month: str) -
         ticker = etf["ticker"]
         t_map = monthly_map.get(ticker, {})
         info = t_map.get(target_month)
-        # 상장 이전 월(예: SGOV 2020-05 이전)은 미래 데이터를 끌어오지 않고 None 유지
         if info is None and t_map:
             sorted_keys = sorted(t_map.keys())
             if target_month > sorted_keys[-1]:
@@ -269,6 +329,8 @@ def main():
     bond_monthly = fetch_monthly_etf_history(BOND_ETFS)
     commodity_monthly = fetch_monthly_etf_history(COMMODITY_ETFS)
     commodity_detail_monthly = fetch_monthly_etf_history(COMMODITY_DETAIL_ETFS)
+
+    xl_sector_etfs = [e for e in EQUITY_ETFS if not e.get("is_benchmark")]
 
     target_months = [m for m in z_level.index if m >= START_MONTH]
     timeline = []
@@ -351,6 +413,7 @@ def main():
         month_bonds = build_month_snapshot(BOND_ETFS, bond_monthly, m)
         month_commodities = build_month_snapshot(COMMODITY_ETFS, commodity_monthly, m)
         month_comm_details = build_month_snapshot(COMMODITY_DETAIL_ETFS, commodity_detail_monthly, m)
+        sector_mcap_ranking = compute_auto_sector_mcap_ranking(xl_sector_etfs, equity_monthly, m)
 
         sector_only = [e for e in month_equities if not e.get("is_benchmark") and e["mom_pct"] is not None]
         top3_equities = sorted(sector_only, key=lambda x: x["mom_pct"], reverse=True)[:3]
@@ -387,6 +450,7 @@ def main():
                 **overall_phase,
             },
             "clock": clock_items,
+            "sector_mcap_ranking": sector_mcap_ranking,
             "top3_etfs": top3_equities,
             "etfs": month_equities,
             "top3_bonds": top3_bonds,
@@ -406,7 +470,7 @@ def main():
     with open("data/cycle_history.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
 
-    print(f"Successfully generated {len(timeline)} months with Equities, iShares 8 Bonds, and Commodities.")
+    print(f"Successfully generated {len(timeline)} months with auto-calculated sector market cap rankings.")
 
 
 if __name__ == "__main__":
