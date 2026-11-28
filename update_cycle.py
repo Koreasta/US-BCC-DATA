@@ -182,36 +182,87 @@ def get_curve_status(spread_10_2) -> dict:
         return {"status": "정상 우상향", "color": "#059669", "bg": "#ECFDF5"}
 
 
+def map_dividend_date_to_cycle_month(div_dt) -> str:
+    """
+    실제 배당일(div_dt)을 앱의 매월 10일 기준일(YYYY-MM-10)에 매핑:
+    - 해당 월 10일 이전(day <= 10) 배당 발생 -> 당월(YYYY-MM) 10일에 반영
+    - 해당 월 10일 이후(day > 10, 예: 1월 30일, 4월 30일, 7월 31일, 10월 30일) 배당 발생
+      -> 다음 달(YYYY-(MM+1)) 10일(2월 10일, 5월 10일, 8월 10일, 11월 10일)에 반영
+    """
+    y = div_dt.year
+    m = div_dt.month
+    if div_dt.day > 10:
+        m += 1
+        if m > 12:
+            m = 1
+            y += 1
+    return f"{y:04d}-{m:02d}"
+
+
 def fetch_monthly_etf_history(etf_list: list, current_ym: str) -> dict:
     etf_monthly = {}
     for etf in etf_list:
         ticker = etf["ticker"]
         try:
-            hist = yf.Ticker(ticker).history(start="2018-05-01", interval="1mo")
-            hist = hist.dropna(subset=["Close"])
-            hist.index = hist.index.strftime("%Y-%m")
-            hist = hist[~hist.index.duplicated(keep="last")]
-            pct = hist["Close"].pct_change() * 100
-            month_map = {}
-            for m in hist.index:
-                price = round(float(hist.loc[m, "Close"]), 2)
-                mom = round(float(pct.loc[m]), 2) if pd.notna(pct.loc[m]) else 0.0
-                month_map[m] = {"price": price, "mom_pct": mom}
+            t_obj = yf.Ticker(ticker)
+            # 가격 변동을 왜곡하지 않는 실제 종가(auto_adjust=False) 및 실제 배당금(Dividends) 분리 조회
+            daily_hist = t_obj.history(start="2018-05-01", interval="1d", auto_adjust=False)
+            daily_hist = daily_hist.dropna(subset=["Close"])
 
-            # 당월(current_ym) 월봉이 아직 미형성된 경우 최근 일봉/종가로 보완
-            if current_ym not in month_map and len(month_map) > 0:
-                last_k = sorted(month_map.keys())[-1]
-                last_price = month_map[last_k]["price"]
-                try:
-                    d_hist = yf.Ticker(ticker).history(period="5d", interval="1d").dropna(subset=["Close"])
-                    if len(d_hist) > 0 and last_price and last_price > 0:
-                        latest_p = round(float(d_hist["Close"].iloc[-1]), 2)
-                        latest_mom = round(((latest_p - last_price) / last_price) * 100, 2)
-                        month_map[current_ym] = {"price": latest_p, "mom_pct": latest_mom}
-                    else:
-                        month_map[current_ym] = {"price": last_price, "mom_pct": 0.0}
-                except Exception:
-                    month_map[current_ym] = {"price": last_price, "mom_pct": 0.0}
+            # 일봉에서 월말 종가 추출
+            month_close_series = daily_hist["Close"].resample("ME").last().dropna()
+            month_close_series.index = month_close_series.index.strftime("%Y-%m")
+            month_close_series = month_close_series[~month_close_series.index.duplicated(keep="last")]
+            pct = month_close_series.pct_change() * 100
+
+            # 실제 배당 이벤트 추출 및 다음 10일 기준월(cycle_ym) 매핑
+            div_by_cycle_ym = {}
+            if "Dividends" in daily_hist.columns:
+                div_events = daily_hist[daily_hist["Dividends"] > 0]
+                for dt_idx, row in div_events.iterrows():
+                    div_amt = float(row["Dividends"])
+                    ex_px = float(row["Close"])
+                    if div_amt <= 0 or ex_px <= 0:
+                        continue
+                    cycle_ym = map_dividend_date_to_cycle_month(dt_idx)
+                    ex_date_str = dt_idx.strftime("%Y-%m-%d")
+                    yield_pct = (div_amt / ex_px) * 100.0
+
+                    if cycle_ym not in div_by_cycle_ym:
+                        div_by_cycle_ym[cycle_ym] = {
+                            "div_amount": 0.0,
+                            "div_yield_pct": 0.0,
+                            "div_ex_dates": [],
+                        }
+                    div_by_cycle_ym[cycle_ym]["div_amount"] = round(
+                        div_by_cycle_ym[cycle_ym]["div_amount"] + div_amt, 4
+                    )
+                    div_by_cycle_ym[cycle_ym]["div_yield_pct"] = round(
+                        div_by_cycle_ym[cycle_ym]["div_yield_pct"] + yield_pct, 4
+                    )
+                    div_by_cycle_ym[cycle_ym]["div_ex_dates"].append(ex_date_str)
+
+            month_map = {}
+            all_yms = sorted(set(list(month_close_series.index) + [current_ym]))
+            for m in all_yms:
+                if m in month_close_series.index:
+                    price = round(float(month_close_series.loc[m]), 2)
+                    mom = round(float(pct.loc[m]), 2) if pd.notna(pct.loc[m]) else 0.0
+                elif len(month_map) > 0:
+                    prev_m = sorted(month_map.keys())[-1]
+                    price = month_map[prev_m]["price"]
+                    mom = 0.0
+                else:
+                    continue
+
+                d_info = div_by_cycle_ym.get(m)
+                month_map[m] = {
+                    "price": price,
+                    "mom_pct": mom,
+                    "div_amount": d_info["div_amount"] if d_info else 0.0,
+                    "div_yield_pct": d_info["div_yield_pct"] if d_info else 0.0,
+                    "div_ex_dates": d_info["div_ex_dates"] if d_info else [],
+                }
 
             etf_monthly[ticker] = month_map
         except Exception:
@@ -284,7 +335,14 @@ def build_month_snapshot(etf_list: list, monthly_map: dict, target_month: str) -
         if info is None and t_map:
             sorted_keys = sorted(t_map.keys())
             if target_month > sorted_keys[-1]:
-                info = t_map[sorted_keys[-1]]
+                last_info = t_map[sorted_keys[-1]]
+                info = {
+                    "price": last_info["price"],
+                    "mom_pct": 0.0,
+                    "div_amount": 0.0,
+                    "div_yield_pct": 0.0,
+                    "div_ex_dates": [],
+                }
         results.append({
             "ticker": ticker,
             "name": etf["name"],
@@ -292,6 +350,9 @@ def build_month_snapshot(etf_list: list, monthly_map: dict, target_month: str) -
             "is_benchmark": etf.get("is_benchmark", False),
             "current_price": info["price"] if info else None,
             "mom_pct": info["mom_pct"] if info else None,
+            "div_amount": info.get("div_amount", 0.0) if info else 0.0,
+            "div_yield_pct": info.get("div_yield_pct", 0.0) if info else 0.0,
+            "div_ex_dates": info.get("div_ex_dates", []) if info else [],
         })
     return results
 
